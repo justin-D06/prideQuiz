@@ -1733,7 +1733,7 @@
     },
     {
       "id": "quizz_expr_talons_origine",
-      "image": "/images/heels.jpg",
+      "image": "images/heels.webp",
       "credits_image": "Image by Pexels from Pixabay",
       "question_fr_FR": "À l'origine, pour qui les talons hauts ont-ils été conçus ?",
       "question_en_EN": "Who were high heels originally designed for?",
@@ -2182,7 +2182,7 @@
     },
     {
       "id": "quizz_style_stiletto",
-      "image": "/images/stiletto.jpg",
+      "image": "images/stiletto.webp",
       "credits_image": "Image by Aesthetic Journey from Pixabay",
       "question_fr_FR": "Comment s'appelle le talon très haut et très fin, nommé d'après un poignard italien ?",
       "question_en_EN": "What is the very high, very thin heel named after an Italian dagger?",
@@ -2195,7 +2195,7 @@
     },
     {
       "id": "quizz_style_kitten_heel",
-      "image": "/images/heels.jpg",
+      "image": "images/heels.webp",
       "credits_image": "",
       "question_fr_FR": "Comment appelle-t-on un petit talon fin de 3 à 5 cm, idéal pour débuter ?",
       "question_en_EN": "What do you call a short, thin heel of about 1 to 2 inches, ideal for beginners?",
@@ -2208,7 +2208,7 @@
     },
     {
       "id": "quizz_style_marcher_talons",
-      "image": "/images/heels.jpg",
+      "image": "images/heels.webp",
       "credits_image": "",
       "question_fr_FR": "Quelle est la bonne façon de poser le pied quand on marche en talons ?",
       "question_en_EN": "What is the right way to place your foot when walking in heels?",
@@ -2305,7 +2305,7 @@
       "credits_image": "",
       "question_fr_FR": "Comment s'appelle la moustache dont les pointes sont recourbées vers le haut ?",
       "question_en_EN": "What is a moustache with ends curled upward called?",
-      "reponse_fr_FR": "La moustache en guidon (handlebar)",
+      "reponse_fr_FR": "La moustache en guidon",
       "reponse_en_EN": "The handlebar moustache",
       "other_reponses_fr_FR": "La moustache en fer à cheval; La moustache en crayon",
       "other_reponses_en_EN": "The horseshoe moustache; The pencil moustache",
