@@ -1,7 +1,19 @@
-# Politique de confidentialité
+## prideQuiz – Privacy Policy
+*Last updated: December 21, 2026*
 
-L'application **prideQuiz** est conçue pour respecter strictement votre vie privée. Aucune donnée personnelle (nom, adresse e-mail, identifiant publicitaire ou géolocalisation) n'est collectée, stockée, suivie ni transmise à des tiers. Les connexions réseau établies par l'application servent exclusivement au téléchargement technique des données de jeu depuis nos serveurs ; les adresses IP nécessaires à cette communication ne sont ni enregistrées, ni conservées, ni croisées avec d'autres informations. Pour toute question, vous pouvez nous contacter à : **pestainc@gmail.com.
+prideQuiz is developed by JustinApp as a personal project.
 
-# Privacy Policy
+#### Data collection
+The app does not collect, store or share any personal data. It does not require an account and contains no ads, analytics or tracking tools.
 
-The **prideQuiz** app is designed to strictly respect your privacy. No personal data (such as name, email address, advertising ID, or geolocation) is collected, stored, tracked, or transmitted to third parties. Network connections made by the app are used exclusively for the technical download of game data from our servers; IP addresses necessary for this communication are neither recorded, stored, nor cross-referenced with other information. If you have any questions, you can contact us at: **pestainc@gmail.com**.
+#### Data stored on your device
+Some information, such as your progress or settings, may be saved only on your device so the app works properly. This information is never sent to us and is deleted if the app is uninstalled.
+
+#### Third-party services
+The app loads its content from pages hosted on GitHub Pages. As with any website, GitHub may record technical data, such as your IP address, in its server logs. This data is handled by GitHub under its own privacy policy: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+#### Changes
+This policy may be updated from time to time. The latest version is always available at this address.
+
+#### Contact
+For any questions: XXX.
