@@ -21,7 +21,7 @@
       "image": "images/gay-flag.webp",
       "reponse_fr_Fr": "Drapeau gay",
       "reponse_en_EN": "Gay flag",
-      "level": 1,
+      "level": 2,
       "type": "flags"
     },
     {
@@ -61,7 +61,7 @@
       "image": "images/genderQueer-flag.svg",
       "reponse_fr_Fr": "Drapeau genderqueer",
       "reponse_en_EN": "Genderqueer flag",
-      "level": 1,
+      "level": 3,
       "type": "flags"
     },
     {
@@ -69,7 +69,7 @@
       "image": "images/ally-straight-flag.svg",
       "reponse_fr_Fr": "Drapeau des alliés hétéros",
       "reponse_en_EN": "Heterosexual Allies Flag",
-      "level": 1,
+      "level": 3,
       "type": "flags"
     },
     {
@@ -129,8 +129,8 @@
       "credits_image": "Made by AI",
       "question_fr_FR": "Que représente le blanc sur le drapeau trans ?",
       "question_en_EN": "What does the white on the trans flag represent?",
-      "reponse_fr_FR": "Les personnes intersexes, en transition ou en questionnement.",
-      "reponse_en_EN": "Intersex people, people in transition or questioning their gender identity.",
+      "reponse_fr_FR": "Les personnes intersexes, en transition ou en questionnement",
+      "reponse_en_EN": "Intersex people, people in transition or questioning their gender identity",
       "other_reponses_fr_FR": "Aucun genre; Rien, c'est juste pour séparer les autres couleurs",
       "other_reponses_en_EN": "No gender; Nothing, it's just to separate the other colors",
       "level": 2,
@@ -148,7 +148,7 @@
       "reponse_en_EN": 1978,
       "other_reponses_fr_FR": "1960; 1995",
       "other_reponses_en_EN": "1960; 1995",
-      "level": 1,
+      "level": 3,
       "type": "quizz"
     },
     {
@@ -161,10 +161,10 @@
       "reponse_en_EN": "Tucking",
       "other_reponses_fr_FR": "Le binding; le Padding",
       "other_reponses_en_EN": "Binding; Padding",
-      "level": 4,
+      "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Utilisée par des femmes trans et des drag queens. Le binding, lui, sert à aplatir la poitrine, et le padding à ajouter des formes.",
-      "explication_en_EN": "Used by trans women and drag queens. Binding flattens the chest, and padding adds curves."
+      "explication_fr_FR": "Utilisée par des femmes trans et des drag queens. Le binding, lui, sert à aplatir la poitrine, et le padding à ajouter des formes",
+      "explication_en_EN": "Used by trans women and drag queens. Binding flattens the chest, and padding adds curves"
     },
     {
       "id": "quizz_comingOut",
@@ -178,15 +178,15 @@
       "other_reponses_en_EN": "Starting a hormonal transition; Leaving a group",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Ça vient de l'anglais « coming out of the closet », sortir du placard. Et ce n'est pas un moment unique : on le refait souvent, avec chaque nouvelle personne.",
-      "explication_en_EN": "It comes from \"coming out of the closet\". And it's not a one-off moment: people often do it again and again, with each new person."
+      "explication_fr_FR": "Ça vient de l'anglais « coming out of the closet », sortir du placard. Et ce n'est pas un moment unique : on le refait souvent, avec chaque nouvelle personne",
+      "explication_en_EN": "It comes from \"coming out of the closet\". And it's not a one-off moment: people often do it again and again, with each new person"
     },
     {
       "id": "quizz_hetero_origine",
       "image": "images/straight-flag.webp",
       "credits_image": "X",
-      "question_fr_FR": "Le mot « hétérosexuel » a été inventé...",
-      "question_en_EN": "The word \"heterosexual\" was coined in...",
+      "question_fr_FR": "Le mot « hétérosexuel » a été inventé..",
+      "question_en_EN": "The word \"heterosexual\" was coined in..",
       "reponse_fr_FR": "En 1869",
       "reponse_en_EN": "In 1869",
       "other_reponses_fr_FR": "En 1950; En 1930",
@@ -219,8 +219,8 @@
       "other_reponses_en_EN": "Demisexuality; Relationship anarchy",
       "level": 4,
       "type": "quizz",
-      "explication_fr_FR": "Ça n'empêche ni l'amitié, ni la tendresse, ni une vie bien remplie. On peut aussi être asexuel·le et tomber amoureux·se, ou l'inverse.",
-      "explication_en_EN": "It doesn't rule out friendship, affection or a full life. You can also be asexual and fall in love, or the other way round."
+      "explication_fr_FR": "Ça n'empêche ni l'amitié, ni la tendresse, ni une vie bien remplie. On peut aussi être asexuel·le et tomber amoureux·se, ou l'inverse",
+      "explication_en_EN": "It doesn't rule out friendship, affection or a full life. You can also be asexual and fall in love, or the other way round"
     },
     {
       "id": "quiz_what_lgbt",
@@ -260,8 +260,8 @@
       "other_reponses_en_EN": "Alexandre Grothendieck; John von Neumann",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "On estime que son travail a raccourci la Seconde Guerre mondiale de plusieurs années. Pourtant, il a été forcé de suivre une castration chimique. Le Royaume-Uni l'a gracié en 2013, et il est aussi considéré comme l'un des pères de l'informatique.",
-      "explication_en_EN": "His work is thought to have shortened World War II by several years. Yet he was forced to undergo chemical castration. The UK pardoned him in 2013, and he is also considered one of the fathers of computing."
+      "explication_fr_FR": "On estime que son travail a raccourci la Seconde Guerre mondiale de plusieurs années. Pourtant, il a été forcé de suivre une castration chimique. Le Royaume-Uni l'a gracié en 2013, et il est aussi considéré comme l'un des pères de l'informatique",
+      "explication_en_EN": "His work is thought to have shortened World War II by several years. Yet he was forced to undergo chemical castration. The UK pardoned him in 2013, and he is also considered one of the fathers of computing"
     },
     {
       "id": "quizz__color_bisexual",
@@ -269,10 +269,10 @@
       "credits_image": "",
       "question_fr_FR": "Sur le drapeau bisexuel, que représente la bande violette ?",
       "question_en_EN": "On the bisexual flag, what does the purple stripe stand for?",
-      "reponse_fr_FR": "L'attirance pour plus d'un genre.",
-      "reponse_en_EN": "Attraction to more than one gender.",
-      "other_reponses_fr_FR": "Être attiré seulement par les hommes et les femmes.; Le troisième genre.",
-      "other_reponses_en_EN": "Being attracted to both men and women only.; The third gender.",
+      "reponse_fr_FR": "L'attirance pour plus d'un genre",
+      "reponse_en_EN": "Attraction to more than one gender",
+      "other_reponses_fr_FR": "Être attiré seulement par les hommes et les femmes; Le troisième genre",
+      "other_reponses_en_EN": "Being attracted to both men and women only; The third gender",
       "level": 2,
       "type": "quizz"
     },
@@ -282,10 +282,10 @@
       "credits_image": "Crédits manquants",
       "question_fr_FR": "Le préservatif protège-t-il de toutes les IST ?",
       "question_en_EN": "Do condoms protect against all STIs?",
-      "reponse_fr_FR": "Non, pas totalement.",
-      "reponse_en_EN": "No, not completely.",
-      "other_reponses_fr_FR": "Oui, de toutes; Non, seulement des IST à transmission cutanée.",
-      "other_reponses_en_EN": "Yes, all of them; No, only STIs transmitted via skin-to-skin contact.",
+      "reponse_fr_FR": "Non, pas totalement",
+      "reponse_en_EN": "No, not completely",
+      "other_reponses_fr_FR": "Oui, de toutes; Non, seulement des IST à transmission cutanée",
+      "other_reponses_en_EN": "Yes, all of them; No, only STIs transmitted via skin-to-skin contact",
       "level": 2,
       "type": "quizz"
     },
@@ -301,8 +301,8 @@
       "other_reponses_en_EN": "Spain; Canada; Belgium",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "C'était en 2001. Les quatre premiers mariages ont été célébrés à minuit pile, le 1er avril, par le maire d'Amsterdam.",
-      "explication_en_EN": "It was in 2001. The first four weddings were held at the stroke of midnight on 1 April, by the mayor of Amsterdam."
+      "explication_fr_FR": "C'était en 2001. Les quatre premiers mariages ont été célébrés à minuit pile, le 1er avril, par le maire d'Amsterdam",
+      "explication_en_EN": "It was in 2001. The first four weddings were held at the stroke of midnight on 1 April, by the mayor of Amsterdam"
     },
     {
       "id": "quizz_drag",
@@ -312,8 +312,8 @@
       "question_en_EN": "Who can do drag?",
       "reponse_fr_FR": "Tout le monde",
       "reponse_en_EN": "Anyone",
-      "other_reponses_fr_FR": "Les hommes gays.; Les personnes en transition.",
-      "other_reponses_en_EN": "Gay men.; People in transition.",
+      "other_reponses_fr_FR": "Les hommes gays; Les personnes en transition",
+      "other_reponses_en_EN": "Gay men; People in transition",
       "level": 1,
       "type": "quizz"
     },
@@ -329,8 +329,8 @@
       "other_reponses_en_EN": "A way to hide the shape of the penis; A therapy that helps link sexual orientation and sexual identity",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Il est utilisé par des hommes trans, des personnes non-binaires ou des drag kings, avec un vêtement spécial : le binder. Et pas trop longtemps, pour respirer à l'aise.",
-      "explication_en_EN": "It's used by trans men, non-binary people and drag kings, with a special garment: the binder. And not for too long, so you can breathe easily."
+      "explication_fr_FR": "Il est utilisé par des hommes trans, des personnes non-binaires ou des drag kings, avec un vêtement spécial : le binder. Et pas trop longtemps, pour respirer à l'aise",
+      "explication_en_EN": "It's used by trans men, non-binary people and drag kings, with a special garment: the binder. And not for too long, so you can breathe easily"
     },
     {
       "id": "quizz__gaypride",
@@ -344,8 +344,8 @@
       "other_reponses_en_EN": "A music festival for gay artists only; A party for LGBT+ people only",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Une marche annuelle, à la fois festive et politique, qui célèbre les identités LGBTQ+. Elle vise à promouvoir l'égalité des droits et la visibilité de la communauté.",
-      "explication_en_EN": "An annual march—at once festive and political—that celebrates LGBTQ+ identities. It aims to promote equal rights and the visibility of the community."
+      "explication_fr_FR": "Une marche annuelle, à la fois festive et politique, qui célèbre les identités LGBTQ+. Elle vise à promouvoir l'égalité des droits et la visibilité de la communauté",
+      "explication_en_EN": "An annual march—at once festive and political—that celebrates LGBTQ+ identities. It aims to promote equal rights and the visibility of the community"
     },
     {
       "id": "quizz_flag_pride",
@@ -372,8 +372,8 @@
       "other_reponses_en_EN": "The first Pride march in Europe; The Woodstock festival; The Compton's Cafeteria Revolt",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Le 28 juin 1969, la police fait une descente au Stonewall Inn, un bar gay. Pour une fois, les client·es résistent, et les émeutes durent plusieurs nuits. Les Prides sont nées de ces nuits-là.",
-      "explication_en_EN": "On 28 June 1969, police raided the Stonewall Inn, a gay bar. For once, the customers fought back, and the riots lasted several nights. Pride marches were born from those nights."
+      "explication_fr_FR": "Le 28 juin 1969, la police fait une descente au Stonewall Inn, un bar gay. Pour une fois, les client·es résistent, et les émeutes durent plusieurs nuits. Les Prides sont nées de ces nuits-là",
+      "explication_en_EN": "On 28 June 1969, police raided the Stonewall Inn, a gay bar. For once, the customers fought back, and the riots lasted several nights. Pride marches were born from those nights"
     },
     {
       "id": "quizz_cisgenre",
@@ -400,8 +400,8 @@
       "other_reponses_en_EN": "Someone whose gender changes from day to day; Someone who does drag offstage",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Ça peut concerner les chromosomes, les hormones ou les organes génitaux. C'est loin d'être rare : l'ONU estime que jusqu'à 1,7 % des personnes naissent intersexes.",
-      "explication_en_EN": "It can involve chromosomes, hormones or genitals. It's far from rare: up to 1.7% of people are estimated to be born intersex."
+      "explication_fr_FR": "Ça peut concerner les chromosomes, les hormones ou les organes génitaux. C'est loin d'être rare : l'ONU estime que jusqu'à 1,7 % des personnes naissent intersexes",
+      "explication_en_EN": "It can involve chromosomes, hormones or genitals. It's far from rare: up to 1.7% of people are estimated to be born intersex"
     },
     {
       "id": "quizz_stonewall",
@@ -448,14 +448,14 @@
       "credits_image": "Made by AI",
       "question_fr_FR": "Pourquoi certains se définissent-ils eux-mêmes comme « queer », traduit par bizarre ?",
       "question_en_EN": "Why do some people define themselves as \"queer\"?",
-      "reponse_fr_FR": "C'est une insulte que la communauté a reprise avec fierté.",
+      "reponse_fr_FR": "C'est une insulte que la communauté a reprise avec fierté",
       "reponse_en_EN": "It was a slur that the community reclaimed with pride",
-      "other_reponses_fr_FR": "C'est le nom d'une marque de mode des années 90; C'est une ville anglaise célèbre pour sa Pride",
-      "other_reponses_en_EN": "It's the name of a 90s fashion brand; It's an English town famous for its Pride",
-      "level": 4,
+      "other_reponses_fr_FR": "C'est le nom d'une marque de mode des années 90; C'est un acronyme créé par des militants dans les années 1980",
+      "other_reponses_en_EN": "It's the name of a 90s fashion brand; It's an acronym created by activists in the 1980s",
+      "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Retourner une insulte, c'est lui enlever son pouvoir. Aujourd'hui, « queer » sert aussi de mot-parapluie pour toutes les personnes qui ne rentrent pas dans les cases hétéro et cis.",
-      "explication_en_EN": "Reclaiming a slur takes away its power. Today, \"queer\" is also an umbrella term for anyone who doesn't fit the straight and cis boxes."
+      "explication_fr_FR": "Retourner une insulte, c'est lui enlever son pouvoir. Aujourd'hui, « queer » sert aussi de mot-parapluie pour toutes les personnes qui ne rentrent pas dans les cases hétéro et cis",
+      "explication_en_EN": "Reclaiming a slur takes away its power. Today, \"queer\" is also an umbrella term for anyone who doesn't fit the straight and cis boxes"
     },
     {
       "id": "quizz_asexuel",
@@ -469,8 +469,8 @@
       "other_reponses_en_EN": "No, never; Only with another asexual person",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "L'asexualité concerne l'attirance sexuelle, pas les sentiments. Beaucoup de personnes asexuelles vivent en couple, amoureuses comme tout le monde.",
-      "explication_en_EN": "Asexuality is about sexual attraction, not feelings. Many asexual people are in loving relationships like anyone else."
+      "explication_fr_FR": "L'asexualité concerne l'attirance sexuelle, pas les sentiments. Beaucoup de personnes asexuelles vivent en couple, amoureuses comme tout le monde",
+      "explication_en_EN": "Asexuality is about sexual attraction, not feelings. Many asexual people are in loving relationships like anyone else"
     },
     {
       "id": "quizz_disneyConservateur",
@@ -478,10 +478,10 @@
       "credits_image": "Made by AI",
       "question_fr_FR": "Comment les studios de cinéma sortent-ils des films avec des scènes queer dans des pays conservateurs ?",
       "question_en_EN": "How do film studios release movies containing queer scenes in conservative countries?",
-      "reponse_fr_FR": "Ils coupent les scènes avec des personnages LGBTQ+.",
-      "reponse_en_EN": "They cut out scenes with LGBTQ+ characters.",
+      "reponse_fr_FR": "Ils coupent les scènes avec des personnages LGBTQ+",
+      "reponse_en_EN": "They cut out scenes with LGBTQ+ characters",
       "other_reponses_fr_FR": "Ils dépensent des milliards pour avoir le droit de tout diffuser; Ils négocient âprement",
-      "other_reponses_en_EN": "They spend billions for the rights to broadcast everything; They negotiate fiercely.",
+      "other_reponses_en_EN": "They spend billions for the rights to broadcast everything; They negotiate fiercely",
       "level": 2,
       "type": "quizz"
     },
@@ -493,7 +493,7 @@
       "question_en_EN": "According to GLAAD, what kind of role do LGBT+ characters most often have in films?",
       "reponse_fr_FR": "Un second rôle",
       "reponse_en_EN": "A supporting role",
-      "other_reponses_fr_FR": "Des rôles « inutiles » juste pour ajouter un queer à la distribution.; Le méchant",
+      "other_reponses_fr_FR": "Des rôles « inutiles » juste pour ajouter un queer à la distribution; Le méchant",
       "other_reponses_en_EN": "\"Pointless\" roles, included solely to add a queer character to the cast; The villain",
       "level": 4,
       "type": "quizz"
@@ -536,8 +536,8 @@
       "other_reponses_en_EN": "Sir; It depends on how she looks",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Une femme trans est une femme, qu'elle ait ou non un « passing », une opération ou des papiers à jour. Dans le doute, tu peux simplement demander ses pronoms.",
-      "explication_en_EN": "A trans woman is a woman, whether or not she \"passes\", has had surgery or updated papers. If in doubt, you can simply ask her pronouns."
+      "explication_fr_FR": "Une femme trans est une femme, qu'elle ait ou non un « passing », une opération ou des papiers à jour. Dans le doute, tu peux simplement demander ses pronoms",
+      "explication_en_EN": "A trans woman is a woman, whether or not she \"passes\", has had surgery or updated papers. If in doubt, you can simply ask her pronouns"
     },
     {
       "id": "quizz_deadName",
@@ -545,14 +545,14 @@
       "credits_image": "",
       "question_fr_FR": "Que désigne le terme « deadname » ?",
       "question_en_EN": "What is a \"deadname\"?",
-      "reponse_fr_FR": "Prénom de naissance abandonné après une transition.",
-      "reponse_en_EN": "Birth name abandoned following a transition.",
-      "other_reponses_fr_FR": "Un nom de scène pour les shows de drag.; Un nom utilisé avant une détransition.",
-      "other_reponses_en_EN": "A stage name for drag shows.; A name used before a detransition.",
+      "reponse_fr_FR": "Prénom de naissance abandonné après une transition",
+      "reponse_en_EN": "Birth name abandoned following a transition",
+      "other_reponses_fr_FR": "Un nom de scène pour les shows de drag; Un nom utilisé avant une détransition",
+      "other_reponses_en_EN": "A stage name for drag shows; A name used before a detransition",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "C'est l'ancien prénom donné à la naissance à une personne trans, qu'elle n'utilise plus. L'utiliser est souvent perçu comme irrespectueux.",
-      "explication_en_EN": "This is the name given at birth to a trans person, which they no longer use. Using it is often perceived as disrespectful."
+      "explication_fr_FR": "C'est l'ancien prénom donné à la naissance à une personne trans, qu'elle n'utilise plus. L'utiliser est souvent perçu comme irrespectueux",
+      "explication_en_EN": "This is the name given at birth to a trans person, which they no longer use. Using it is often perceived as disrespectful"
     },
     {
       "id": "quizz_katyPerry",
@@ -566,8 +566,8 @@
       "other_reponses_en_EN": "Taylor Swift; Lady Gaga",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Le titre a été numéro 1 dans une vingtaine de pays. Il a aussi été critiqué pour présenter le baiser entre filles comme un simple jeu.",
-      "explication_en_EN": "The song hit number 1 in around twenty countries. It was also criticised for presenting kissing girls as just a game."
+      "explication_fr_FR": "Le titre a été numéro 1 dans une vingtaine de pays. Il a aussi été critiqué pour présenter le baiser entre filles comme un simple jeu",
+      "explication_en_EN": "The song hit number 1 in around twenty countries. It was also criticised for presenting kissing girls as just a game"
     },
     {
       "id": "quizz_gayPride_juin",
@@ -577,8 +577,8 @@
       "question_en_EN": "Why is June Pride Month?",
       "reponse_fr_FR": "En souvenir des émeutes de Stonewall qui se sont déroulées en juin",
       "reponse_en_EN": "The Stonewall riots took place in June",
-      "other_reponses_fr_FR": "Parce que le drapeau LGBTQ+ a été hissé pour la première fois en juin 1978.; En hommage au premier mariage gay qui a eu lieu en juin 1999.",
-      "other_reponses_en_EN": "Because the LGBTQ+ flag was hoisted for the first time in June 1978.; In tribute to the first gay marriage, which took place in June 1999.",
+      "other_reponses_fr_FR": "Parce que le drapeau LGBTQ+ a été hissé pour la première fois en juin 1978; En hommage au premier mariage gay qui a eu lieu en juin 1999",
+      "other_reponses_en_EN": "Because the LGBTQ+ flag was hoisted for the first time in June 1978; In tribute to the first gay marriage, which took place in June 1999",
       "level": 3,
       "type": "quizz",
       "explication_fr_FR": "Ce mois rend hommage aux émeutes de Stonewall (juin 1969), lorsque la communauté LGBTQ+ de New York s'est soulevée contre les descentes de police.\n\n[Wikipédia](https://en.wikipedia.org/wiki/Stonewall_riots)",
@@ -596,8 +596,8 @@
       "other_reponses_en_EN": "An ad campaign invented by brands; An official holiday created by the UN",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Instauré officiellement aux États-Unis en 1999 (sous le nom de Gay and Lesbian Pride Month), il dépasse aujourd'hui le cadre d'un simple défilé. Il sert aussi à sensibiliser via des conférences, des événements culturels et des collectes de fonds.",
-      "explication_en_EN": "Officially established in the United States in 1999 (under the name \"Gay and Lesbian Pride Month\"), it now extends beyond the scope of a simple parade. It also serves to raise awareness through conferences, cultural events, and fundraising."
+      "explication_fr_FR": "Instauré officiellement aux États-Unis en 1999 (sous le nom de Gay and Lesbian Pride Month), il dépasse aujourd'hui le cadre d'un simple défilé. Il sert aussi à sensibiliser via des conférences, des événements culturels et des collectes de fonds",
+      "explication_en_EN": "Officially established in the United States in 1999 (under the name \"Gay and Lesbian Pride Month\"), it now extends beyond the scope of a simple parade. It also serves to raise awareness through conferences, cultural events, and fundraising"
     },
     {
       "id": "quizz_pansexuel",
@@ -605,8 +605,8 @@
       "credits_image": "Made by AI",
       "question_fr_FR": "Selon ILGA World, la pansexualité est :",
       "question_en_EN": "According IGLA World, pansexuality is:",
-      "reponse_fr_FR": "Une attirance non limitée par le genre.",
-      "reponse_en_EN": "An attraction not limited by gender.",
+      "reponse_fr_FR": "Une attirance non limitée par le genre",
+      "reponse_en_EN": "An attraction not limited by gender",
       "other_reponses_fr_FR": "Un choix de vie purement abstinent envers tout le monde; Une forme d'attirance pour toute la nature",
       "other_reponses_en_EN": "A purely abstinent lifestyle choice towards everyone; A form of attraction to all of nature",
       "level": 1,
@@ -635,7 +635,7 @@
       "reponse_en_EN": "No, they have their own taste, like anyone",
       "other_reponses_fr_FR": "Oui, sans aucun critère; Oui, mais seulement pendant la Pride",
       "other_reponses_en_EN": "Yes, with no criteria at all; Yes, but only during Pride",
-      "level": 3,
+      "level": 2,
       "type": "quizz"
     },
     {
@@ -661,7 +661,7 @@
       "reponse_en_EN": "Yes, of course",
       "other_reponses_fr_FR": "Non, elle a besoin de plusieurs partenaires; Seulement avec une autre personne pan",
       "other_reponses_en_EN": "No, they need several partners; Only with another pan person",
-      "level": 3,
+      "level": 2,
       "type": "quizz"
     },
     {
@@ -700,7 +700,7 @@
       "reponse_en_EN": "Mika",
       "other_reponses_fr_FR": "Will.i.am; Robbie Williams",
       "other_reponses_en_EN": "Will.i.am; Robbie Williams",
-      "level": 4,
+      "level": 2,
       "type": "quizz"
     },
     {
@@ -713,7 +713,7 @@
       "reponse_en_EN": "RuPaul's Drag Race",
       "other_reponses_fr_FR": "The Queen's Gambit; America's Next Top Model",
       "other_reponses_en_EN": "The Queen's Gambit; America's Next Top Model",
-      "level": 4,
+      "level": 2,
       "type": "quizz",
       "explication_fr_FR": "Lancée en 2009 aux États-Unis, elle existe aujourd'hui dans une vingtaine de pays : Royaume-Uni, France, Brésil, Philippines…",
       "explication_en_EN": "Launched in 2009 in the US, it now exists in around twenty countries: the UK, France, Brazil, the Philippines…"
@@ -724,10 +724,10 @@
       "credits_image": "",
       "question_fr_FR": "Une personne demisexuelle, c'est quoi ?",
       "question_en_EN": "What is a demisexual person?",
-      "reponse_fr_FR": "Une personne attirée sexuellement par une autre seulement en cas de forte relation émotionnelle.",
-      "reponse_en_EN": "A person who is sexually attracted to another only when a strong emotional connection exists.",
-      "other_reponses_fr_FR": "Une personne attirée uniquement par le sexe.",
-      "other_reponses_en_EN": "A person attracted solely to sex.",
+      "reponse_fr_FR": "Une personne attirée sexuellement par une autre seulement en cas de forte relation émotionnelle",
+      "reponse_en_EN": "A person who is sexually attracted to another only when a strong emotional connection exists",
+      "other_reponses_fr_FR": "Une personne attirée uniquement par le sexe",
+      "other_reponses_en_EN": "A person attracted solely to sex",
       "level": 1,
       "type": "quizz"
     },
@@ -739,8 +739,8 @@
       "question_en_EN": "For a demisexual person, what has to come first?",
       "reponse_fr_FR": "Le lien affectif",
       "reponse_en_EN": "The emotional bond",
-      "other_reponses_fr_FR": "Le coup de foudre physique; Le mariage",
-      "other_reponses_en_EN": "Physical love at first sight; Marriage",
+      "other_reponses_fr_FR": "Le coup de foudre physique; Le sexe",
+      "other_reponses_en_EN": "Physical love at first sight; Sex",
       "level": 2,
       "type": "quizz"
     },
@@ -763,10 +763,10 @@
       "credits_image": "",
       "question_fr_FR": "Selon la psychologue et militante Brenda Blasingame, comment est définie la bisexualité ?",
       "question_en_EN": "According to psychologist and activist Brenda Blasingame, how is bisexuality defined?",
-      "reponse_fr_FR": "Une attirance envers plus d'un genre.",
-      "reponse_en_EN": "An attraction to more than one gender.",
-      "other_reponses_fr_FR": "Une attirance envers son genre et un autre seulement.",
-      "other_reponses_en_EN": "An attraction to their own gender and another only.",
+      "reponse_fr_FR": "Une attirance envers plus d'un genre",
+      "reponse_en_EN": "An attraction to more than one gender",
+      "other_reponses_fr_FR": "Une attirance envers son genre et un autre seulement",
+      "other_reponses_en_EN": "An attraction to their own gender and another only",
       "level": 4,
       "type": "quizz"
     },
@@ -776,14 +776,14 @@
       "credits_image": "By Peter Salanki from San Francisco, USA - The bisexual pride flagUploaded by Anastasiarasputin, CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=27240080",
       "question_fr_FR": "Que dit le « Manifeste bisexuel » publié en 1990 ?",
       "question_en_EN": "What does the \"Bisexual Manifesto\" published in 1990 say?",
-      "reponse_fr_FR": "Être bisexuel n'empêche ni la monogamie ni les relations stables.",
-      "reponse_en_EN": "That being bisexual does not preclude either monogamy or stable relationships.",
-      "other_reponses_fr_FR": "La bisexualité n'existe que chez les personnes célibataires.; Pour qu'un bisexuel soit heureux, il doit coucher avec beaucoup de monde.",
-      "other_reponses_en_EN": "That bisexuality only exists among single people.; For a bisexual person to be happy, they must sleep with many people.",
+      "reponse_fr_FR": "Être bisexuel n'empêche ni la monogamie ni les relations stables",
+      "reponse_en_EN": "That being bisexual does not preclude either monogamy or stable relationships",
+      "other_reponses_fr_FR": "La bisexualité n'existe que chez les personnes célibataires; Pour qu'un bisexuel soit heureux, il doit coucher avec beaucoup de monde",
+      "other_reponses_en_EN": "That bisexuality only exists among single people; For a bisexual person to be happy, they must sleep with many people",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Ce texte fondateur dénonce la biphobie en rejetant les clichés associant la bisexualité à l'infidélité ou à l'incapacité de s'engager. Il refuse que les personnes bi soient forcées de choisir un camp entre hétérosexualité et homosexualité.",
-      "explication_en_EN": "This foundational text denounces biphobia by rejecting clichés that associate bisexuality with infidelity or an inability to commit. It rejects the notion that bi individuals should be forced to choose a side between heterosexuality and homosexuality."
+      "explication_fr_FR": "Ce texte fondateur dénonce la biphobie en rejetant les clichés associant la bisexualité à l'infidélité ou à l'incapacité de s'engager. Il refuse que les personnes bi soient forcées de choisir un camp entre hétérosexualité et homosexualité",
+      "explication_en_EN": "This foundational text denounces biphobia by rejecting clichés that associate bisexuality with infidelity or an inability to commit. It rejects the notion that bi individuals should be forced to choose a side between heterosexuality and homosexuality"
     },
     {
       "id": "quiz_other_personnes",
@@ -791,14 +791,14 @@
       "credits_image": "",
       "question_fr_FR": "Comment caractérise-t-on généralement les idées et revendications au sein de la communauté LGBTQ+ ?",
       "question_en_EN": "How are the ideas and demands within the LGBTQ+ community generally characterized?",
-      "reponse_fr_FR": "Par une grande diversité de courants, avec des désaccords internes fréquents.",
-      "reponse_en_EN": "Through a wide diversity of currents, with frequent internal disagreements.",
-      "other_reponses_fr_FR": "Par un consensus politique strict, imposé à tous ses membres.; Par une doctrine officielle validée chaque année par un conseil.",
-      "other_reponses_en_EN": "Through a strict political consensus, imposed on all its members.; Through an official doctrine validated each year by a council.",
+      "reponse_fr_FR": "Par une grande diversité de courants, avec des désaccords internes fréquents",
+      "reponse_en_EN": "Through a wide diversity of currents, with frequent internal disagreements",
+      "other_reponses_fr_FR": "Par un consensus politique strict, imposé à tous ses membres; Par une doctrine officielle validée chaque année par un conseil",
+      "other_reponses_en_EN": "Through a strict political consensus, imposed on all its members; Through an official doctrine validated each year by a council",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "La communauté n'est pas un bloc uniforme et ses débats internes sont nombreux, notamment entre partisans de l'intégration et militants plus radicaux. Accepter ces désaccords est essentiel, car le mouvement rassemble des vécus très différents.",
-      "explication_en_EN": "The community is not a uniform bloc, and it is marked by numerous internal debates—notably between proponents of integration and more radical activists. Acknowledging these disagreements is essential, as the movement brings together people with very different life experiences."
+      "explication_fr_FR": "La communauté n'est pas un bloc uniforme et ses débats internes sont nombreux, notamment entre partisans de l'intégration et militants plus radicaux. Accepter ces désaccords est essentiel, car le mouvement rassemble des vécus très différents",
+      "explication_en_EN": "The community is not a uniform bloc, and it is marked by numerous internal debates—notably between proponents of integration and more radical activists. Acknowledging these disagreements is essential, as the movement brings together people with very different life experiences"
     },
     {
       "id": "quiz_cross_straight",
@@ -812,8 +812,8 @@
       "other_reponses_en_EN": "Yes, necessarily; Only if he also wears makeup",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Les vêtements relèvent de l'expression de genre, l'attirance de l'orientation sexuelle. Ce sont deux choses indépendantes.",
-      "explication_en_EN": "Clothes are about gender expression, attraction is about sexual orientation. They're two separate things."
+      "explication_fr_FR": "Les vêtements relèvent de l'expression de genre, l'attirance de l'orientation sexuelle. Ce sont deux choses indépendantes",
+      "explication_en_EN": "Clothes are about gender expression, attraction is about sexual orientation. They're two separate things"
     },
     {
       "id": "quiz_straight_homophobe",
@@ -827,8 +827,8 @@
       "other_reponses_en_EN": "No, never; Only if they have gay friends",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Un garçon un peu efféminé ou une fille au look masculin peuvent se faire insulter, qu'ils soient hétéros ou non. L'homophobie vise ce que les gens imaginent.",
-      "explication_en_EN": "A slightly effeminate boy or a girl with a masculine look can get insulted, straight or not. Homophobia targets what people imagine."
+      "explication_fr_FR": "Un garçon un peu efféminé ou une fille au look masculin peuvent se faire insulter, qu'ils soient hétéros ou non. L'homophobie vise ce que les gens imaginent",
+      "explication_en_EN": "A slightly effeminate boy or a girl with a masculine look can get insulted, straight or not. Homophobia targets what people imagine"
     },
     {
       "id": "quiz_name_echelle",
@@ -876,9 +876,9 @@
       "question_fr_FR": "Le drag est-il une discipline artistique accessible à toutes et tous, sans distinction de genre ou d'orientation sexuelle ?",
       "question_en_EN": "Is drag an art form accessible to everyone, regardless of gender or sexual orientation?",
       "reponse_fr_FR": "Oui, tout le monde a le droit de pratiquer cet art",
-      "reponse_en_EN": "Yes, everyone has the right to practice this art.",
+      "reponse_en_EN": "Yes, everyone has the right to practice this art",
       "other_reponses_fr_FR": "Non, il faut faire partie des LGBTQ+; Non, il faut être gay",
-      "other_reponses_en_EN": "No, you have to be part of the LGBTQ+ community; No, you have to be gay.",
+      "other_reponses_en_EN": "No, you have to be part of the LGBTQ+ community; No, you have to be gay",
       "level": 3,
       "type": "quizz"
     },
@@ -888,10 +888,10 @@
       "credits_image": "",
       "question_fr_FR": "Quelle est la différence entre un homme qui porte du vernis à ongles et un homme gay ?",
       "question_en_EN": "What is the difference between a man who wears nail polish and a gay man?",
-      "reponse_fr_FR": "L'un est une simple décoration et l'autre relève de l'orientation sexuelle.",
-      "reponse_en_EN": "One is a mere decoration, while the other relates to sexual orientation.",
-      "other_reponses_fr_FR": "L'un relève de l'identité de genre, l'autre de son orientation sexuelle.; L'un relève du travestissement, et l'autre, d'une identité de genre.",
-      "other_reponses_en_EN": "One relates to gender identity, the other to sexual orientation.; One relates to cross-dressing, and the other to a gender identity.",
+      "reponse_fr_FR": "L'un est une simple décoration et l'autre relève de l'orientation sexuelle",
+      "reponse_en_EN": "One is a mere decoration, while the other relates to sexual orientation",
+      "other_reponses_fr_FR": "L'un relève de l'identité de genre, l'autre de son orientation sexuelle; L'un relève du travestissement, et l'autre, d'une identité de genre",
+      "other_reponses_en_EN": "One relates to gender identity, the other to sexual orientation; One relates to cross-dressing, and the other to a gender identity",
       "level": 4,
       "type": "quizz",
       "explication_fr_FR": "Des rappeurs, des footballeurs, des rockeurs… beaucoup d'hommes hétéros en portent. Et dans l'Antiquité, le vernis était même réservé aux hommes puissants !",
@@ -922,8 +922,8 @@
       "other_reponses_en_EN": "A man; A woman, but only if she's had surgery",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Le mot important, c'est « femme ». « Trans » dit seulement qu'on lui a attribué un autre genre à la naissance.",
-      "explication_en_EN": "The important word is \"woman\". \"Trans\" only says she was assigned a different gender at birth."
+      "explication_fr_FR": "Le mot important, c'est « femme ». « Trans » dit seulement qu'on lui a attribué un autre genre à la naissance",
+      "explication_en_EN": "The important word is \"woman\". \"Trans\" only says she was assigned a different gender at birth"
     },
     {
       "id": "quizz_gay_oms",
@@ -937,8 +937,8 @@
       "other_reponses_en_EN": "2001; 1982; 1973",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Oui, c'est récent ! Et pour la transidentité, il a fallu attendre 2019 pour qu'elle ne soit plus classée parmi les troubles mentaux.",
-      "explication_en_EN": "Yes, that's recent! And for being trans, it took until 2019 for it to be removed from the list of mental disorders."
+      "explication_fr_FR": "Oui, c'est récent ! Et pour la transidentité, il a fallu attendre 2019 pour qu'elle ne soit plus classée parmi les troubles mentaux",
+      "explication_en_EN": "Yes, that's recent! And for being trans, it took until 2019 for it to be removed from the list of mental disorders"
     },
     {
       "id": "quizz_transFirstMeet",
@@ -946,33 +946,33 @@
       "credits_image": "Image by Tumisu from Pixabay",
       "question_fr_FR": "Quelle est la différence entre une transition sociale et une transition médicale ?",
       "question_en_EN": "What is the difference between a social transition and a medical transition?",
-      "reponse_fr_FR": "L'une concerne le prénom, le look, etc., et l'autre, les traitements ou chirurgies.",
-      "reponse_en_EN": "One concerns one's first name, look, etc., and the other, treatments or surgeries.",
-      "other_reponses_fr_FR": "L'une concerne uniquement le changement d'état civil et l'autre les traitements médicaux.; L'une est une étape préparatoire et temporaire avant la seconde, qui est obligatoire.",
-      "other_reponses_en_EN": "One concerns only a change of civil status, and the other concerns medical treatments.; The first is a preparatory and temporary stage before the second, which is mandatory.",
+      "reponse_fr_FR": "L'une concerne le prénom, le look, etc., et l'autre, les traitements ou chirurgies",
+      "reponse_en_EN": "One concerns one's first name, look, etc., and the other, treatments or surgeries",
+      "other_reponses_fr_FR": "L'une concerne uniquement le changement d'état civil et l'autre les traitements médicaux; L'une est une étape préparatoire et temporaire avant la seconde, qui est obligatoire",
+      "other_reponses_en_EN": "One concerns only a change of civil status, and the other concerns medical treatments; The first is a preparatory and temporary stage before the second, which is mandatory",
       "level": 1,
       "type": "quizz"
     },
     {
       "id": "lst_1",
-      "value_fr_Fr": "Être bisexuel ne signifie pas ressentir exactement la même attirance pour les hommes et les femmes. Désir physique et attachement amoureux peuvent être dissociés : on peut par exemple être attiré physiquement par les femmes tout en ne tombant amoureux que des hommes.",
-      "value_en_EN": "Being bisexual does not mean experiencing the exact same level of attraction toward men and women. Physical desire and romantic attachment can be separate: for instance, one might be physically attracted to women while only falling in love with men.",
+      "value_fr_Fr": "Être bisexuel ne signifie pas ressentir exactement la même attirance pour les hommes et les femmes. Désir physique et attachement amoureux peuvent être dissociés : on peut par exemple être attiré physiquement par les femmes tout en ne tombant amoureux que des hommes",
+      "value_en_EN": "Being bisexual does not mean experiencing the exact same level of attraction toward men and women. Physical desire and romantic attachment can be separate: for instance, one might be physically attracted to women while only falling in love with men",
       "type": "lst",
       "level": 2,
       "image": "bisexual-flag.webp"
     },
     {
       "id": "lst_2",
-      "value_fr_Fr": "Dans les années 2010, l'essor de Tumblr a provoqué une explosion de nouveaux drapeaux LGBT+. Contrairement aux drapeaux historiques portés par des mouvements collectifs, beaucoup de ces créations récentes ont été dessinées à la va-vite par des internautes isolés, sans réel ancrage historique ni consensus durable.",
-      "value_en_EN": "In the 2010s, the rise of Tumblr triggered an explosion of new LGBT+ flags. Unlike the historical flags associated with collective movements, many of these recent creations were hastily designed by individual internet users, lacking any real historical grounding or lasting consensus.",
+      "value_fr_Fr": "Dans les années 2010, l'essor de Tumblr a provoqué une explosion de nouveaux drapeaux LGBT+. Contrairement aux drapeaux historiques portés par des mouvements collectifs, beaucoup de ces créations récentes ont été dessinées à la va-vite par des internautes isolés, sans réel ancrage historique ni consensus durable",
+      "value_en_EN": "In the 2010s, the rise of Tumblr triggered an explosion of new LGBT+ flags. Unlike the historical flags associated with collective movements, many of these recent creations were hastily designed by individual internet users, lacking any real historical grounding or lasting consensus",
       "type": "lst",
       "level": 3,
       "image": "plein_de_drapeaux.webp"
     },
     {
   "id": "lst_3",
-  "value_fr_Fr": "Le mot « transsexuel(le) » est un ancien terme médical désuet : il laisse croire que la transidentité relève de la sexualité ou d'une pathologie. On lui préfère « transgenre », mais utilisé comme adjectif et jamais seul comme un nom. On dit « une personne transgenre » (ou « une femme transgenre », « un homme transgenre ») pour désigner quelqu'un dont le genre diffère de celui assigné à la naissance : on parle avant tout d'une personne, pas d'une étiquette.",
-  "value_en_EN": "The word \"transsexual\" is an outdated medical term: it suggests being trans is about sexuality or an illness. \"Transgender\" is preferred instead, used as an adjective and never as a noun on its own. Say \"a transgender person\" (or \"a transgender woman\", \"a transgender man\") to refer to someone whose gender differs from the one assigned at birth: it's about a person first, not a label.",
+  "value_fr_Fr": "Le mot « transsexuel(le) » est un ancien terme médical désuet : il laisse croire que la transidentité relève de la sexualité ou d'une pathologie. On lui préfère « transgenre », mais utilisé comme adjectif et jamais seul comme un nom. On dit « une personne transgenre » (ou « une femme transgenre », « un homme transgenre ») pour désigner quelqu'un dont le genre diffère de celui assigné à la naissance : on parle avant tout d'une personne, pas d'une étiquette",
+  "value_en_EN": "The word \"transsexual\" is an outdated medical term: it suggests being trans is about sexuality or an illness. \"Transgender\" is preferred instead, used as an adjective and never as a noun on its own. Say \"a transgender person\" (or \"a transgender woman\", \"a transgender man\") to refer to someone whose gender differs from the one assigned at birth: it's about a person first, not a label",
   "type": "lst",
   "level": 2,
   "image": "flag-trans-sceene.webp"
@@ -980,8 +980,8 @@
 ,
     {
       "id": "lst_4",
-      "value_fr_Fr": "Beaucoup d'expressions courantes sont en réalité insultantes ou dépassées et souvent utilisées par pure ignorance. Les termes issus du porno (shemale, tranny) ou de la médecine ancienne (hermaphrodite, transsexuel) sont aujourd'hui remplacés par personne intersexe ou personne transgenre. De même, on parle d'orientation sexuelle plutôt que de préférence, car il ne s'agit pas d'un choix.",
-      "value_en_EN": "Many common expressions are, in fact, insulting or outdated, and are often used out of pure ignorance. Terms originating from the porn industry (such as \"shemale\" or \"tranny\") or from archaic medical terminology (such as \"hermaphrodite\" or \"transsexual\") have now been replaced by terms like \"intersex person\" or \"transgender person.\" Similarly, the term \"sexual orientation\" is used rather than \"sexual preference,\" as it is not a matter of choice.",
+      "value_fr_Fr": "Beaucoup d'expressions courantes sont en réalité insultantes ou dépassées et souvent utilisées par pure ignorance. Les termes issus du porno (shemale, tranny) ou de la médecine ancienne (hermaphrodite, transsexuel) sont aujourd'hui remplacés par personne intersexe ou personne transgenre. De même, on parle d'orientation sexuelle plutôt que de préférence, car il ne s'agit pas d'un choix",
+      "value_en_EN": "Many common expressions are, in fact, insulting or outdated, and are often used out of pure ignorance. Terms originating from the porn industry (such as \"shemale\" or \"tranny\") or from archaic medical terminology (such as \"hermaphrodite\" or \"transsexual\") have now been replaced by terms like \"intersex person\" or \"transgender person.\" Similarly, the term \"sexual orientation\" is used rather than \"sexual preference,\" as it is not a matter of choice",
       "type": "lst",
       "level": 3,
       "image": "gay-pride.webp"
@@ -992,10 +992,10 @@
       "credits_image": "",
       "question_fr_FR": "Dans l'Antiquité (à Babylone, en Chine, etc.), à qui le vernis à ongles était-il réservé ?",
       "question_en_EN": "In ancient times (in Babylon, China, etc.), for whom was nail polish reserved?",
-      "reponse_fr_FR": "Aux hommes de haut rang.",
-      "reponse_en_EN": "To men of high rank.",
-      "other_reponses_fr_FR": "Aux prêtresses des temples.; Aux acteurs de théâtre.",
-      "other_reponses_en_EN": "To the priestesses of the temples.; To theater actors.",
+      "reponse_fr_FR": "Aux hommes de haut rang",
+      "reponse_en_EN": "To men of high rank",
+      "other_reponses_fr_FR": "Aux prêtresses des temples; Aux acteurs de théâtre",
+      "other_reponses_en_EN": "To the priestesses of the temples; To theater actors",
       "level": 3,
       "type": "quizz"
     },
@@ -1005,14 +1005,14 @@
   "credits_image": "",
   "question_fr_FR": "Lequel de ces critères fait partie du test de Vito Russo (utilisé par la GLAAD) pour évaluer la représentation LGBTQ+ au cinéma ?",
   "question_en_EN": "Which of these criteria is part of the Vito Russo Test (used by GLAAD) to evaluate LGBTQ+ representation in film?",
-  "reponse_fr_FR": "Le personnage ne doit pas être défini uniquement par son orientation sexuelle ou son identité de genre.",
-  "reponse_en_EN": "The character must not be defined solely by their sexual orientation or gender identity.",
-  "other_reponses_fr_FR": "Le personnage doit être l'un des rôles principaux du film.; Son histoire doit obligatoirement tourner autour de la culture LGBTQ+.",
-  "other_reponses_en_EN": "The character must have one of the lead roles in the film.; Their storyline must revolve around LGBTQ+ culture.",
+  "reponse_fr_FR": "Le personnage ne doit pas être défini uniquement par son orientation sexuelle ou son identité de genre",
+  "reponse_en_EN": "The character must not be defined solely by their sexual orientation or gender identity",
+  "other_reponses_fr_FR": "Le personnage doit être l'un des rôles principaux du film; Son histoire doit obligatoirement tourner autour de la culture LGBTQ+",
+  "other_reponses_en_EN": "The character must have one of the lead roles in the film; Their storyline must revolve around LGBTQ+ culture",
   "level": 4,
   "type": "quizz",
-  "explication_fr_FR": "Utilisé par l'association américaine GLAAD, le test de Vito Russo repose sur 3 critères : le film contient un personnage clairement identifiable comme LGBTQ+, ce personnage n'est pas défini uniquement par son orientation ou son identité de genre, et son retrait aurait un impact important sur l'intrigue.",
-  "explication_en_EN": "Used by the US organization GLAAD, the Vito Russo Test has 3 criteria: the film contains an identifiably LGBTQ+ character, the character is not defined solely by their sexual orientation or gender identity, and removing them would significantly affect the plot."
+  "explication_fr_FR": "Utilisé par l'association américaine GLAAD, le test de Vito Russo repose sur 3 critères : le film contient un personnage clairement identifiable comme LGBTQ+, ce personnage n'est pas défini uniquement par son orientation ou son identité de genre, et son retrait aurait un impact important sur l'intrigue",
+  "explication_en_EN": "Used by the US organization GLAAD, the Vito Russo Test has 3 criteria: the film contains an identifiably LGBTQ+ character, the character is not defined solely by their sexual orientation or gender identity, and removing them would significantly affect the plot"
 },
     {
       "id": "quizz_3",
@@ -1020,10 +1020,10 @@
       "credits_image": "",
       "question_fr_FR": "Quelle première a marqué la saison 14 de RuPaul's Drag Race, en 2022 ?",
       "question_en_EN": "What first marked season 14 of RuPaul's Drag Race, in 2022?",
-      "reponse_fr_FR": "La participation d'un homme cisgenre et hétérosexuel.",
-      "reponse_en_EN": "The participation of a cisgender, heterosexual man.",
-      "other_reponses_fr_FR": "La victoire d'un drag king.; La participation de Victoria Scone, première femme cisgenre.",
-      "other_reponses_en_EN": "The victory of a drag king.; The participation of Victoria Scone, the first cisgender woman.",
+      "reponse_fr_FR": "La participation d'un homme cisgenre et hétérosexuel",
+      "reponse_en_EN": "The participation of a cisgender, heterosexual man",
+      "other_reponses_fr_FR": "La victoire d'un drag king; La participation de Victoria Scone, première femme cisgenre",
+      "other_reponses_en_EN": "The victory of a drag king; The participation of Victoria Scone, the first cisgender woman",
       "level": 3,
       "type": "quizz"
     },
@@ -1046,10 +1046,10 @@
       "credits_image": "",
       "question_fr_FR": "Selon le Trans Murder Monitoring de TGEU, à quel rythme les personnes transgenres sont-elles recensées comme assassinées dans le monde ?",
       "question_en_EN": "According to TGEU’s Trans Murder Monitoring, at what rate are transgender people recorded as having been murdered worldwide?",
-      "reponse_fr_FR": "Environ une personne toutes les 32 heures.",
-      "reponse_en_EN": "About one person every 32 hours.",
-      "other_reponses_fr_FR": "Environ une personne toutes les 6 heures.; En moyenne une personne toutes les 24 heures.",
-      "other_reponses_en_EN": "About one person every 6 hours.; On average, one person every 24 hours.",
+      "reponse_fr_FR": "Environ une personne toutes les 32 heures",
+      "reponse_en_EN": "About one person every 32 hours",
+      "other_reponses_fr_FR": "Environ une personne toutes les 6 heures; En moyenne une personne toutes les 24 heures",
+      "other_reponses_en_EN": "About one person every 6 hours; On average, one person every 24 hours",
       "level": 4,
       "type": "quizz"
     },
@@ -1059,10 +1059,10 @@
       "credits_image": "",
       "question_fr_FR": "Que commémore le Transgender Day of Remembrance, le 20 novembre ?",
       "question_en_EN": "What does the Transgender Day of Remembrance, on November 20, commemorate?",
-      "reponse_fr_FR": "La mémoire des personnes transgenres assassinées.",
-      "reponse_en_EN": "The memory of murdered transgender people.",
-      "other_reponses_fr_FR": "La première fois qu'une personne a officiellement changé de genre.",
-      "other_reponses_en_EN": "The first time a person officially changed their gender.",
+      "reponse_fr_FR": "La mémoire des personnes transgenres assassinées",
+      "reponse_en_EN": "The memory of murdered transgender people",
+      "other_reponses_fr_FR": "La première fois qu'une personne a officiellement changé de genre",
+      "other_reponses_en_EN": "The first time a person officially changed their gender",
       "level": 4,
       "type": "quizz"
     },
@@ -1091,8 +1091,8 @@
       "other_reponses_en_EN": "The circus; The opera",
       "level": 4,
       "type": "quizz",
-      "explication_fr_FR": "Ancêtre du café-théâtre, le music-hall britannique a propulsé les premières stars du travestissement masculin à la fin du XIXe siècle. L'artiste Vesta Tilley y est même devenue la femme la mieux payée du pays grâce à ses imitations de dandys.",
-      "explication_en_EN": "A precursor to the *café-théâtre* (cabaret-style theater), the British music hall propelled the first stars of male impersonation to fame in the late 19th century. The performer Vesta Tilley even became the highest-paid woman in the country, thanks to her portrayals of dandies."
+      "explication_fr_FR": "Ancêtre du café-théâtre, le music-hall britannique a propulsé les premières stars du travestissement masculin à la fin du XIXe siècle. L'artiste Vesta Tilley y est même devenue la femme la mieux payée du pays grâce à ses imitations de dandys",
+      "explication_en_EN": "A precursor to the *café-théâtre* (cabaret-style theater), the British music hall propelled the first stars of male impersonation to fame in the late 19th century. The performer Vesta Tilley even became the highest-paid woman in the country, thanks to her portrayals of dandies"
     },
     {
       "id": "quizz_9",
@@ -1106,8 +1106,8 @@
       "other_reponses_en_EN": "A drag king; A fake queen",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Eh oui, une femme peut être drag queen ! Elle exagère les codes de la féminité, comme les drag queens hommes.",
-      "explication_en_EN": "Yes, a woman can be a drag queen! She exaggerates the codes of femininity, just like male drag queens."
+      "explication_fr_FR": "Eh oui, une femme peut être drag queen ! Elle exagère les codes de la féminité, comme les drag queens hommes",
+      "explication_en_EN": "Yes, a woman can be a drag queen! She exaggerates the codes of femininity, just like male drag queens"
     },
     {
       "id": "quizz_10",
@@ -1141,10 +1141,10 @@
       "credits_image": "",
       "question_fr_FR": "Qu'est-ce que la dysphorie de genre ?",
       "question_en_EN": "What is gender dysphoria?",
-      "reponse_fr_FR": "La détresse liée au décalage entre identité de genre et sexe de naissance.",
-      "reponse_en_EN": "Distress related to the discrepancy between gender identity and sex assigned at birth.",
-      "other_reponses_fr_FR": "Le rejet des rôles et des stéréotypes imposés.; L'hésitation durable sur son orientation sexuelle et affective.",
-      "other_reponses_en_EN": "The rejection of imposed roles and stereotypes.; Prolonged uncertainty regarding one’s sexual and emotional orientation.",
+      "reponse_fr_FR": "La détresse liée au décalage entre identité de genre et sexe de naissance",
+      "reponse_en_EN": "Distress related to the discrepancy between gender identity and sex assigned at birth",
+      "other_reponses_fr_FR": "Le rejet des rôles et des stéréotypes imposés; L'hésitation durable sur son orientation sexuelle et affective",
+      "other_reponses_en_EN": "The rejection of imposed roles and stereotypes; Prolonged uncertainty regarding one’s sexual and emotional orientation",
       "level": 3,
       "type": "quizz"
     },
@@ -1154,25 +1154,25 @@
       "credits_image": "",
       "question_fr_FR": "Quelle affirmation reflète la réalité des mouvements LGBT+ dans le monde ?",
       "question_en_EN": "Which statement reflects the reality of LGBT+ movements around the world?",
-      "reponse_fr_FR": "Les personnes concernées ont des opinions politiques, sociales et culturelles différentes.",
-      "reponse_en_EN": "The individuals concerned hold different political, social, and cultural views.",
-      "other_reponses_fr_FR": "Faire partie de la communauté implique d'adhérer à un mouvement militant précis.; Il existe des gens haut placés qui fixent les règles de pensée de la communauté.",
-      "other_reponses_en_EN": "Being part of the community entails adhering to a specific activist movement.; There are people in high positions who set the rules for how the community should think.",
+      "reponse_fr_FR": "Les personnes concernées ont des opinions politiques, sociales et culturelles différentes",
+      "reponse_en_EN": "The individuals concerned hold different political, social, and cultural views",
+      "other_reponses_fr_FR": "Faire partie de la communauté implique d'adhérer à un mouvement militant précis; Il existe des gens haut placés qui fixent les règles de pensée de la communauté",
+      "other_reponses_en_EN": "Being part of the community entails adhering to a specific activist movement; There are people in high positions who set the rules for how the community should think",
       "level": 1,
       "type": "quizz"
     },
     {
       "id": "lst_6",
-      "value_fr_Fr": "Au XVIIIe siècle, l'espion français, le chevalier d'Éon, a vécu 33 ans en femme.",
-      "value_en_EN": "In the 18th century, the French spy, the Chevalier d'Éon, lived as a woman for 33 years.",
+      "value_fr_Fr": "Au XVIIIe siècle, l'espion français, le chevalier d'Éon, a vécu 33 ans en femme",
+      "value_en_EN": "In the 18th century, the French spy, the Chevalier d'Éon, lived as a woman for 33 years",
       "type": "lst",
       "level": 2,
       "image": "X"
     },
     {
       "id": "lst_8",
-      "value_fr_Fr": "Dans la culture drag, le style « glamour » (ou pageant) vise l'élégance classique et le réalisme en reproduisant les codes d'une femme sophistiquée. À l'opposé, le style « camp » mise volontairement sur l'outrance, l'humour et la caricature avec des maquillages et costumes exagérés.",
-      "value_en_EN": "In drag culture, the \"glamour\" (or \"pageant\") style aims for classic elegance and realism by emulating the aesthetic of a sophisticated woman. In contrast, the \"camp\" style intentionally leans into excess, humor, and caricature, featuring exaggerated makeup and costumes.",
+      "value_fr_Fr": "Dans la culture drag, le style « glamour » (ou pageant) vise l'élégance classique et le réalisme en reproduisant les codes d'une femme sophistiquée. À l'opposé, le style « camp » mise volontairement sur l'outrance, l'humour et la caricature avec des maquillages et costumes exagérés",
+      "value_en_EN": "In drag culture, the \"glamour\" (or \"pageant\") style aims for classic elegance and realism by emulating the aesthetic of a sophisticated woman. In contrast, the \"camp\" style intentionally leans into excess, humor, and caricature, featuring exaggerated makeup and costumes",
       "type": "lst",
       "level": 3,
       "image": "X"
@@ -1183,8 +1183,8 @@
       "credits_image": "",
       "question_fr_FR": "Quelle est la différence entre travestissement et être transgenre ?",
       "question_en_EN": "What is the difference between cross-dressing and being transgender?",
-      "reponse_fr_FR": "L'un relève de l'expression vestimentaire, et l'autre de l'identité de genre.",
-      "reponse_en_EN": "One relates to sartorial expression, and the other to gender identity.",
+      "reponse_fr_FR": "L'un relève de l'expression vestimentaire, et l'autre de l'identité de genre",
+      "reponse_en_EN": "One relates to sartorial expression, and the other to gender identity",
       "other_reponses_fr_FR": "",
       "other_reponses_en_EN": "",
       "level": 2,
@@ -1196,8 +1196,8 @@
       "credits_image": "",
       "question_fr_FR": "Quelle est la différence entre une personne intersexe et une personne transgenre ?",
       "question_en_EN": "What is the difference between an intersex person and a transgender person?",
-      "reponse_fr_FR": "L'un concerne des caractéristiques biologiques à la naissance, l'autre l'identité de genre.",
-      "reponse_en_EN": "One relates to biological characteristics at birth, the other to gender identity.",
+      "reponse_fr_FR": "L'un concerne des caractéristiques biologiques à la naissance, l'autre l'identité de genre",
+      "reponse_en_EN": "One relates to biological characteristics at birth, the other to gender identity",
       "other_reponses_fr_FR": "",
       "other_reponses_en_EN": "",
       "level": 3,
@@ -1215,8 +1215,8 @@
       "other_reponses_en_EN": "Paris; London",
       "level": 4,
       "type": "quizz",
-      "explication_fr_FR": "Fondé par Magnus Hirschfeld, il aidait déjà des personnes trans dans leur transition, bien avant tout le monde.",
-      "explication_en_EN": "Founded by Magnus Hirschfeld, it was already helping trans people transition, long before anyone else."
+      "explication_fr_FR": "Fondé par Magnus Hirschfeld, il aidait déjà des personnes trans dans leur transition, bien avant tout le monde",
+      "explication_en_EN": "Founded by Magnus Hirschfeld, it was already helping trans people transition, long before anyone else"
     },
     {
       "id": "quizz_17",
@@ -1224,14 +1224,14 @@
       "credits_image": "",
       "question_fr_FR": "Dans les années 70, quel objet discret les hommes gays utilisaient-ils pour se faire connaître des autres gays ?",
       "question_en_EN": "In the 1970s, what discreet object did gay men use to make themselves known to other gay men?",
-      "reponse_fr_FR": "Un mouchoir d'une certaine couleur.",
-      "reponse_en_EN": "A handkerchief of a certain color.",
+      "reponse_fr_FR": "Un mouchoir d'une certaine couleur",
+      "reponse_en_EN": "A handkerchief of a certain color",
       "other_reponses_fr_FR": "Un bracelet au poignet droit; Une casquette portée à l'envers",
       "other_reponses_en_EN": "A bracelet on the right wrist; A cap worn backwards",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "C'était le « hanky code » : chaque couleur et chaque poche (gauche ou droite) avait sa signification.",
-      "explication_en_EN": "It was the \"hanky code\": each color and pocket (left or right) had its own meaning."
+      "explication_fr_FR": "C'était le « hanky code » : chaque couleur et chaque poche (gauche ou droite) avait sa signification",
+      "explication_en_EN": "It was the \"hanky code\": each color and pocket (left or right) had its own meaning"
     },
     {
       "id": "quizz_18",
@@ -1239,8 +1239,8 @@
       "credits_image": "",
       "question_fr_FR": "Dans les années 80-90, quel code non officiel était utilisé pour se dire gay ou hétéro ?",
       "question_en_EN": "In the 80s and 90s, what unofficial code was used to signal whether one was gay or straight?",
-      "reponse_fr_FR": "Une boucle d’oreille à gauche : hétéro. À droite : gay.",
-      "reponse_en_EN": "An earring on the left: straight. On the right: gay.",
+      "reponse_fr_FR": "Une boucle d’oreille à gauche : hétéro. À droite : gay",
+      "reponse_en_EN": "An earring on the left: straight. On the right: gay",
       "other_reponses_fr_FR": "",
       "other_reponses_en_EN": "",
       "level": 4,
@@ -1252,14 +1252,14 @@
       "credits_image": "",
       "question_fr_FR": "C'est quoi le Polari ?",
       "question_en_EN": "What is Polari?",
-      "reponse_fr_FR": "Un argot secret utilisé entre gays jusqu'aux années 60.",
-      "reponse_en_EN": "A secret slang used among gay men up until the 1960s.",
-      "other_reponses_fr_FR": "Un sport très populaire dans la communauté gay des années 60.; Une pensée philosophique.",
-      "other_reponses_en_EN": "A very popular sport within the gay community in the 1960s.; A philosophical thought.",
+      "reponse_fr_FR": "Un argot secret utilisé entre gays jusqu'aux années 60",
+      "reponse_en_EN": "A secret slang used among gay men up until the 1960s",
+      "other_reponses_fr_FR": "Un sport très populaire dans la communauté gay des années 60; Une pensée philosophique",
+      "other_reponses_en_EN": "A very popular sport within the gay community in the 1960s; A philosophical thought",
       "level": 4,
       "type": "quizz",
-      "explication_fr_FR": "Il servait à parler sans se faire comprendre, à une époque où être gay était illégal au Royaume-Uni. Quelques mots en restent en anglais, comme « naff ».",
-      "explication_en_EN": "It let people talk without being understood, at a time when being gay was illegal in the UK. A few words survive in English, like \"naff\"."
+      "explication_fr_FR": "Il servait à parler sans se faire comprendre, à une époque où être gay était illégal au Royaume-Uni. Quelques mots en restent en anglais, comme « naff »",
+      "explication_en_EN": "It let people talk without being understood, at a time when being gay was illegal in the UK. A few words survive in English, like \"naff\""
     },
     {
       "id": "lst_9",
@@ -1281,8 +1281,8 @@
       "other_reponses_en_EN": "6; 7; 10",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Le drapeau original comptait aussi une bande rose (la sexualité) et une bande turquoise (l'art et la magie). Elles ont été retirées pour des raisons de production, donnant le drapeau à 6 bandes que l'on connaît.",
-      "explication_en_EN": "The original flag also had a pink stripe (sexuality) and a turquoise stripe (art and magic). They were removed for production reasons, leading to the familiar 6-stripe flag."
+      "explication_fr_FR": "Le drapeau original comptait aussi une bande rose (la sexualité) et une bande turquoise (l'art et la magie). Elles ont été retirées pour des raisons de production, donnant le drapeau à 6 bandes que l'on connaît",
+      "explication_en_EN": "The original flag also had a pink stripe (sexuality) and a turquoise stripe (art and magic). They were removed for production reasons, leading to the familiar 6-stripe flag"
     },
     {
       "id": "quizz_rainbow_vert",
@@ -1335,8 +1335,8 @@
       "other_reponses_en_EN": "Mourning; Community",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Noir : l'asexualité. Gris : la zone grise (graysexualité, demisexualité). Blanc : les personnes non asexuelles alliées. Violet : la communauté.",
-      "explication_en_EN": "Black: asexuality. Grey: the grey area (graysexuality, demisexuality). White: non-asexual allies. Purple: community."
+      "explication_fr_FR": "Noir : l'asexualité. Gris : la zone grise (graysexualité, demisexualité). Blanc : les personnes non asexuelles alliées. Violet : la communauté",
+      "explication_en_EN": "Black: asexuality. Grey: the grey area (graysexuality, demisexuality). White: non-asexual allies. Purple: community"
     },
     {
       "id": "quizz_kertbeny",
@@ -1363,8 +1363,8 @@
       "other_reponses_en_EN": "A purple star; A red circle",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Ce symbole de persécution a ensuite été réapproprié par la communauté, notamment par l'association de lutte contre le sida Act Up dans les années 80.",
-      "explication_en_EN": "This symbol of persecution was later reclaimed by the community, notably by the AIDS activist group Act Up in the 1980s."
+      "explication_fr_FR": "Ce symbole de persécution a ensuite été réapproprié par la communauté, notamment par l'association de lutte contre le sida Act Up dans les années 80",
+      "explication_en_EN": "This symbol of persecution was later reclaimed by the community, notably by the AIDS activist group Act Up in the 1980s"
     },
     {
   "id": "quizz_premiere_marche",
@@ -1378,8 +1378,8 @@
   "other_reponses_en_EN": "1975; 1981",
   "level": 2,
   "type": "quizz",
-  "explication_fr_FR": "Le 28 juin 1970, pour marquer le premier anniversaire des émeutes de Stonewall, des marches ont eu lieu à New York et Los Angeles. D'autres rassemblements se sont aussi tenus ce même week-end à Chicago et San Francisco.",
-  "explication_en_EN": "On 28 June 1970, to mark the first anniversary of the Stonewall riots, marches took place in New York and Los Angeles. Other gatherings were also held that same weekend in Chicago and San Francisco."
+  "explication_fr_FR": "Le 28 juin 1970, pour marquer le premier anniversaire des émeutes de Stonewall, des marches ont eu lieu à New York et Los Angeles. D'autres rassemblements se sont aussi tenus ce même week-end à Chicago et San Francisco",
+  "explication_en_EN": "On 28 June 1970, to mark the first anniversary of the Stonewall riots, marches took place in New York and Los Angeles. Other gatherings were also held that same weekend in Chicago and San Francisco"
 },
     {
       "id": "quizz_star_rivera_johnson",
@@ -1471,8 +1471,8 @@
       "other_reponses_en_EN": "November 20; June 1",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "À ne pas confondre avec le 20 novembre (Transgender Day of Remembrance), qui rend hommage aux victimes. Le 31 mars célèbre les personnes trans vivantes.",
-      "explication_en_EN": "Not to be confused with November 20 (Transgender Day of Remembrance), which honors victims. March 31 celebrates living trans people."
+      "explication_fr_FR": "À ne pas confondre avec le 20 novembre (Transgender Day of Remembrance), qui rend hommage aux victimes",
+      "explication_en_EN": "Not to be confused with November 20 (Transgender Day of Remembrance), which honors victims"
     },
     {
       "id": "quizz_bi_visibility",
@@ -1506,10 +1506,10 @@
       "credits_image": "Made by AI",
       "question_fr_FR": "Quelle est la différence entre un coming out et un outing ?",
       "question_en_EN": "What is the difference between coming out and outing?",
-      "reponse_fr_FR": "Le coming out est choisi par la personne, l'outing est imposé.",
-      "reponse_en_EN": "\"Coming out\" is a choice made by the individual, whereas \"outing\" is imposed upon them.",
-      "other_reponses_fr_FR": "L'outing est l'inverse.; L'outing se fait uniquement sur les réseaux sociaux",
-      "other_reponses_en_EN": "\"Outing\" is the opposite.; Outing only happens on social media",
+      "reponse_fr_FR": "Le coming out est choisi par la personne, l'outing est imposé",
+      "reponse_en_EN": "\"Coming out\" is a choice made by the individual, whereas \"outing\" is imposed upon them",
+      "other_reponses_fr_FR": "L'outing est l'inverse; L'outing se fait uniquement sur les réseaux sociaux",
+      "other_reponses_en_EN": "\"Outing\" is the opposite; Outing only happens on social media",
       "level": 1,
       "type": "quizz"
     },
@@ -1564,8 +1564,8 @@
       "other_reponses_en_EN": "Ally; Androgynous",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Le « A » est souvent confondu avec « allié ». Il désigne en réalité les identités asexuelles, aromantiques et agenres.",
-      "explication_en_EN": "The \"A\" is often mistaken for \"ally\". It actually refers to asexual, aromantic and agender identities."
+      "explication_fr_FR": "Le « A » est souvent confondu avec « allié ». Il désigne en réalité les identités asexuelles, aromantiques et agenres",
+      "explication_en_EN": "The \"A\" is often mistaken for \"ally\". It actually refers to asexual, aromantic and agender identities"
     },
     {
       "id": "quizz_two_spirit",
@@ -1644,8 +1644,8 @@
       "other_reponses_en_EN": "Bronx hip-hop; Studio 54 disco",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Portée par les communautés noires et latinas LGBTQ+ de Harlem, la culture ballroom a été popularisée par le documentaire « Paris Is Burning » (1990) et la série « Pose ».",
-      "explication_en_EN": "Driven by Black and Latino LGBTQ+ communities in Harlem, ballroom culture was popularized by the documentary \"Paris Is Burning\" (1990) and the series \"Pose\"."
+      "explication_fr_FR": "Portée par les communautés noires et latinas LGBTQ+ de Harlem, la culture ballroom a été popularisée par le documentaire « Paris Is Burning » (1990) et la série « Pose »",
+      "explication_en_EN": "Driven by Black and Latino LGBTQ+ communities in Harlem, ballroom culture was popularized by the documentary \"Paris Is Burning\" (1990) and the series \"Pose\""
     },
     {
       "id": "quizz_orlando_woolf",
@@ -1685,8 +1685,8 @@
       "other_reponses_en_EN": "Affirmation therapies; Couples therapy",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Ces pratiques sont reconnues comme inefficaces et dangereuses. Elles sont interdites en France depuis 2022.",
-      "explication_en_EN": "These practices are recognized as ineffective and harmful. They have been banned in France since 2022."
+      "explication_fr_FR": "Ces pratiques sont reconnues comme inefficaces et dangereuses. Elles sont interdites en France depuis 2022",
+      "explication_en_EN": "These practices are recognized as ineffective and harmful. They have been banned in France since 2022"
     },
     {
       "id": "quizz_lambda",
@@ -1726,8 +1726,8 @@
       "other_reponses_en_EN": "Gender identity; Sexual orientation",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "L'identité de genre, c'est qui l'on est. L'expression de genre, c'est ce que l'on montre. L'orientation, c'est qui nous attire. Les trois sont indépendantes.",
-      "explication_en_EN": "Gender identity is who you are. Gender expression is what you show. Orientation is who you're attracted to. All three are independent."
+      "explication_fr_FR": "L'identité de genre, c'est qui l'on est. L'expression de genre, c'est ce que l'on montre. L'orientation, c'est qui nous attire. Les trois sont indépendantes",
+      "explication_en_EN": "Gender identity is who you are. Gender expression is what you show. Orientation is who you're attracted to. All three are independent"
     },
     {
       "id": "quizz_expr_talons_origine",
@@ -1762,9 +1762,9 @@
       "question_fr_FR": "Dans plusieurs pays d'Asie du Sud et du Sud-Est, quel vêtement noué à la taille est porté au quotidien par les hommes ?",
       "question_en_EN": "In several South and Southeast Asian countries, which garment tied at the waist is worn daily by men?",
       "reponse_fr_FR": "Le sarong",
-      "reponse_en_EN": "The sarong",
-      "other_reponses_fr_FR": "Le tutu; La crinoline",
-      "other_reponses_en_EN": "The tutu; The crinoline",
+      "reponse_en_EN": "Sarong",
+      "other_reponses_fr_FR": "Le kadani; Le talaya",
+      "other_reponses_en_EN": "Kadani; Talaya",
       "level": 2,
       "type": "quizz"
     },
@@ -1858,8 +1858,8 @@
       "other_reponses_en_EN": "A drag king; A trans woman",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Être un garçon manqué est une question de style et de goûts, pas d'identité de genre ni d'orientation sexuelle.",
-      "explication_en_EN": "Being a tomboy is about style and tastes, not gender identity or sexual orientation."
+      "explication_fr_FR": "Être un garçon manqué est une question de style et de goûts, pas d'identité de genre ni d'orientation sexuelle",
+      "explication_en_EN": "Being a tomboy is about style and tastes, not gender identity or sexual orientation"
     },
     {
       "id": "quizz_expr_butch",
@@ -1886,21 +1886,8 @@
       "other_reponses_en_EN": "Passing a medical exam; Changing one's first name",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Le passing n'est ni une obligation ni une mesure de légitimité : une personne trans est valide, qu'elle « passe » ou non.",
-      "explication_en_EN": "Passing is neither an obligation nor a measure of legitimacy: a trans person is valid whether they \"pass\" or not."
-    },
-    {
-      "id": "quizz_expr_ms_olympia",
-      "image": "X",
-      "credits_image": "",
-      "question_fr_FR": "Depuis 1980, quelle compétition récompense les meilleures culturistes femmes au monde ?",
-      "question_en_EN": "Since 1980, which competition has crowned the world's best female bodybuilders?",
-      "reponse_fr_FR": "Ms. Olympia",
-      "reponse_en_EN": "Ms. Olympia",
-      "other_reponses_fr_FR": "Miss Univers; Iron Lady Cup",
-      "other_reponses_en_EN": "Miss Universe; Iron Lady Cup",
-      "level": 4,
-      "type": "quizz"
+      "explication_fr_FR": "Le passing n'est ni une obligation ni une mesure de légitimité : une personne trans est valide, qu'elle « passe » ou non",
+      "explication_en_EN": "Passing is neither an obligation nor a measure of legitimacy: a trans person is valid whether they \"pass\" or not"
     },
     {
       "id": "quizz_expr_masculinite_toxique",
@@ -1914,8 +1901,8 @@
       "other_reponses_en_EN": "The idea that all men are bad; A hormonal disease",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Le terme ne vise pas les hommes en eux-mêmes, mais certaines injonctions qui font aussi souffrir les hommes.",
-      "explication_en_EN": "The term doesn't target men themselves, but certain expectations that also hurt men."
+      "explication_fr_FR": "Le terme ne vise pas les hommes en eux-mêmes, mais certaines injonctions qui font aussi souffrir les hommes",
+      "explication_en_EN": "The term doesn't target men themselves, but certain expectations that also hurt men"
     },
     {
       "id": "quizz_style_boutons",
@@ -1929,8 +1916,8 @@
       "other_reponses_en_EN": "On the left; In the middle",
       "level": 1,
       "type": "quizz",
-      "explication_fr_FR": "Sur les vêtements pour femmes, c'est l'inverse : les boutons sont à gauche. Une des explications : autrefois, les femmes riches étaient habillées par des domestiques qui leur faisaient face.",
-      "explication_en_EN": "On women's clothing it's the opposite: buttons are on the left. One explanation: wealthy women used to be dressed by servants standing in front of them."
+      "explication_fr_FR": "Sur les vêtements pour femmes, c'est l'inverse : les boutons sont à gauche. Une des explications : autrefois, les femmes riches étaient habillées par des domestiques qui leur faisaient face",
+      "explication_en_EN": "On women's clothing it's the opposite: buttons are on the left. One explanation: wealthy women used to be dressed by servants standing in front of them"
     },
     {
       "id": "quizz_style_ombre_barbe",
@@ -1944,8 +1931,8 @@
       "other_reponses_en_EN": "Green; Purple",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "L'orange est la couleur opposée au bleu : il l'annule. Astuce très utilisée par les drag queens, les femmes trans et tous ceux qui veulent un teint uniforme.",
-      "explication_en_EN": "Orange is the opposite of blue, so it cancels it out. A trick widely used by drag queens, trans women and anyone wanting an even complexion."
+      "explication_fr_FR": "L'orange est la couleur opposée au bleu : il l'annule. Astuce très utilisée par les drag queens, les femmes trans et tous ceux qui veulent un teint uniforme",
+      "explication_en_EN": "Orange is the opposite of blue, so it cancels it out. A trick widely used by drag queens, trans women and anyone wanting an even complexion"
     },
     {
       "id": "quizz_style_sourcils_colle",
@@ -1959,8 +1946,8 @@
       "other_reponses_en_EN": "Correction fluid; Modeling clay",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "On colle les poils à plat, on poudre, puis on recouvre de fond de teint. Ça libère tout le front pour dessiner des sourcils plus hauts et plus spectaculaires.",
-      "explication_en_EN": "The hairs are glued flat, powdered, then covered with foundation. It frees up the forehead to draw higher, more dramatic brows."
+      "explication_fr_FR": "On colle les poils à plat, on poudre, puis on recouvre de fond de teint. Ça libère tout le front pour dessiner des sourcils plus hauts et plus spectaculaires",
+      "explication_en_EN": "The hairs are glued flat, powdered, then covered with foundation. It frees up the forehead to draw higher, more dramatic brows"
     },
     {
       "id": "quizz_style_crepe_hair",
@@ -1974,8 +1961,8 @@
       "other_reponses_en_EN": "Coffee-dyed cotton; Paintbrush bristles",
       "level": 3,
       "type": "quizz",
-      "explication_fr_FR": "Une autre astuce rapide : tapoter du mascara ou de l'ombre à paupières marron avec une éponge pour imiter une barbe de quelques jours.",
-      "explication_en_EN": "Another quick trick: dab mascara or brown eyeshadow with a sponge to imitate stubble."
+      "explication_fr_FR": "Une autre astuce rapide : tapoter du mascara ou de l'ombre à paupières marron avec une éponge pour imiter une barbe de quelques jours",
+      "explication_en_EN": "Another quick trick: dab mascara or brown eyeshadow with a sponge to imitate stubble"
     },
     {
       "id": "quizz_style_lace_front",
@@ -2028,8 +2015,8 @@
       "other_reponses_en_EN": "A properly sized binder; A sports bra",
       "level": 2,
       "type": "quizz",
-      "explication_fr_FR": "Ce matériau se resserre quand on respire et peut abîmer les côtes et la peau. On choisit un binder à sa taille, on fait des pauses et on ne dort jamais avec.",
-      "explication_en_EN": "This material tightens as you breathe and can damage ribs and skin. Choose a binder in your size, take breaks and never sleep in it."
+      "explication_fr_FR": "Ce matériau se resserre quand on respire et peut abîmer les côtes et la peau. On choisit un binder à sa taille, on fait des pauses et on ne dort jamais avec",
+      "explication_en_EN": "This material tightens as you breathe and can damage ribs and skin. Choose a binder in your size, take breaks and never sleep in it"
     },
     {
       "id": "quizz_style_packer",
@@ -2106,8 +2093,8 @@
       "reponse_en_EN": "From the Greek island of Lesbos",
       "other_reponses_fr_FR": "D'un mot latin signifiant « amie »; Du nom d'une reine égyptienne",
       "other_reponses_en_EN": "From a Latin word meaning \"friend\"; From the name of an Egyptian queen",
-      "explication_fr_FR": "La poétesse Sappho vivait sur l'île de Lesbos, vers 600 av. J.-C. Ses poèmes parlent de son amour pour des femmes : son île a donné le mot « lesbienne », et son nom l'adjectif « saphique ».",
-      "explication_en_EN": "The poet Sappho lived on the island of Lesbos around 600 BC. Her poems speak of her love for women: her island gave us the word \"lesbian\", and her name the adjective \"sapphic\".",
+      "explication_fr_FR": "La poétesse Sappho vivait sur l'île de Lesbos, vers 600 av. J.-C. Ses poèmes parlent de son amour pour des femmes : son île a donné le mot « lesbienne », et son nom l'adjectif « saphique »",
+      "explication_en_EN": "The poet Sappho lived on the island of Lesbos around 600 BC. Her poems speak of her love for women: her island gave us the word \"lesbian\", and her name the adjective \"sapphic\"",
       "level": 1,
       "type": "quizz"
     },
@@ -2121,8 +2108,8 @@
       "reponse_en_EN": "Lesbophobia",
       "other_reponses_fr_FR": "La misandrie; L'homophilie",
       "other_reponses_en_EN": "Misandry; Homophilia",
-      "explication_fr_FR": "La lesbophobie mélange souvent homophobie et sexisme : les lesbiennes sont visées à la fois parce qu'elles aiment les femmes et parce qu'elles sont des femmes.",
-      "explication_en_EN": "Lesbophobia often combines homophobia and sexism: lesbians are targeted both because they love women and because they are women.",
+      "explication_fr_FR": "La lesbophobie mélange souvent homophobie et sexisme : les lesbiennes sont visées à la fois parce qu'elles aiment les femmes et parce qu'elles sont des femmes",
+      "explication_en_EN": "Lesbophobia often combines homophobia and sexism: lesbians are targeted both because they love women and because they are women",
       "level": 1,
       "type": "quizz"
     },
@@ -2136,8 +2123,8 @@
       "reponse_en_EN": "The fact that lesbians are less represented and recognised than gay men",
       "other_reponses_fr_FR": "Le choix des lesbiennes de cacher leur orientation; Un mouvement artistique des années 70",
       "other_reponses_en_EN": "Lesbians choosing to hide their orientation; An art movement from the 70s",
-      "explication_fr_FR": "Dans les films, les séries, l'histoire ou même les associations LGBT+, les lesbiennes ont longtemps été beaucoup moins visibles que les hommes gays. C'est pour lutter contre ça qu'existe une journée de la visibilité lesbienne.",
-      "explication_en_EN": "In films, TV series, history and even LGBT+ organisations, lesbians have long been far less visible than gay men. A lesbian visibility day exists to fight this.",
+      "explication_fr_FR": "Dans les films, les séries, l'histoire ou même les associations LGBT+, les lesbiennes ont longtemps été beaucoup moins visibles que les hommes gays. C'est pour lutter contre ça qu'existe une journée de la visibilité lesbienne",
+      "explication_en_EN": "In films, TV series, history and even LGBT+ organisations, lesbians have long been far less visible than gay men. A lesbian visibility day exists to fight this",
       "level": 1,
       "type": "quizz"
     },
@@ -2151,8 +2138,8 @@
       "reponse_en_EN": "Two interlocked Venus symbols (♀)",
       "other_reponses_fr_FR": "Deux symboles de Mars (♂) entrelacés; Un triangle rose",
       "other_reponses_en_EN": "Two interlocked Mars symbols (♂); A pink triangle",
-      "explication_fr_FR": "Le symbole ♀ (Vénus) représente les femmes : deux ♀ entrelacés représentent l'amour entre femmes. Les deux ♂ entrelacés, eux, représentent les hommes gays.",
-      "explication_en_EN": "The ♀ (Venus) symbol stands for women: two interlocked ♀ represent love between women. Two interlocked ♂ represent gay men.",
+      "explication_fr_FR": "Le symbole ♀ (Vénus) représente les femmes : deux ♀ entrelacés représentent l'amour entre femmes. Les deux ♂ entrelacés, eux, représentent les hommes gays",
+      "explication_en_EN": "The ♀ (Venus) symbol stands for women: two interlocked ♀ represent love between women. Two interlocked ♂ represent gay men",
       "level": 1,
       "type": "quizz"
     },
@@ -2166,8 +2153,8 @@
       "reponse_en_EN": "No, sexual orientation can't be changed",
       "other_reponses_fr_FR": "Oui, c'est souvent une phase; Oui, avec de la patience",
       "other_reponses_en_EN": "Yes, it's often a phase; Yes, with some patience",
-      "explication_fr_FR": "C'est un cliché très répandu, et blessant : il sous-entend que l'amour entre femmes ne serait pas « réel ». Une lesbienne n'attend pas un homme, elle aime les femmes.",
-      "explication_en_EN": "This is a very common and hurtful cliché: it implies that love between women isn't \"real\". A lesbian isn't waiting for a man, she loves women.",
+      "explication_fr_FR": "C'est un cliché très répandu, et blessant : il sous-entend que l'amour entre femmes ne serait pas « réel ». Une lesbienne n'attend pas un homme, elle aime les femmes",
+      "explication_en_EN": "This is a very common and hurtful cliché: it implies that love between women isn't \"real\". A lesbian isn't waiting for a man, she loves women",
       "level": 1,
       "type": "quizz"
     },
@@ -2181,8 +2168,8 @@
       "reponse_en_EN": "Sappho",
       "other_reponses_fr_FR": "Néfertiti; Hypatie",
       "other_reponses_en_EN": "Nefertiti; Hypatia",
-      "explication_fr_FR": "Sappho est l'une des plus grandes poétesses de la Grèce antique. Aujourd'hui, « saphique » désigne l'amour entre femmes, que les personnes soient lesbiennes, bies ou pans.",
-      "explication_en_EN": "Sappho is one of the greatest poets of ancient Greece. Today, \"sapphic\" describes love between women, whether they are lesbian, bi or pan.",
+      "explication_fr_FR": "Sappho est l'une des plus grandes poétesses de la Grèce antique. Aujourd'hui, « saphique » désigne l'amour entre femmes, que les personnes soient lesbiennes, bies ou pans",
+      "explication_en_EN": "Sappho is one of the greatest poets of ancient Greece. Today, \"sapphic\" describes love between women, whether they are lesbian, bi or pan",
       "level": 2,
       "type": "quizz"
     },
@@ -2196,8 +2183,8 @@
       "reponse_en_EN": "Blue Is the Warmest Colour",
       "other_reponses_fr_FR": "Carol; Portrait de la jeune fille en feu",
       "other_reponses_en_EN": "Carol; Portrait of a Lady on Fire",
-      "explication_fr_FR": "Fait unique : le jury de Cannes a remis la Palme d'or au réalisateur Abdellatif Kechiche ET à ses deux actrices, Adèle Exarchopoulos et Léa Seydoux.",
-      "explication_en_EN": "Uniquely: the Cannes jury awarded the Palme d'Or to director Abdellatif Kechiche AND to his two actresses, Adèle Exarchopoulos and Léa Seydoux.",
+      "explication_fr_FR": "Fait unique : le jury de Cannes a remis la Palme d'or au réalisateur Abdellatif Kechiche ET à ses deux actrices, Adèle Exarchopoulos et Léa Seydoux",
+      "explication_en_EN": "Uniquely: the Cannes jury awarded the Palme d'Or to director Abdellatif Kechiche AND to his two actresses, Adèle Exarchopoulos and Léa Seydoux",
       "level": 2,
       "type": "quizz"
     },
@@ -2211,8 +2198,8 @@
       "reponse_en_EN": "The L Word",
       "other_reponses_fr_FR": "Orange Is the New Black; Sex and the City",
       "other_reponses_en_EN": "Orange Is the New Black; Sex and the City",
-      "explication_fr_FR": "The L Word a été l'une des premières séries centrées sur des lesbiennes. Une suite, The L Word: Generation Q, est sortie en 2019.",
-      "explication_en_EN": "The L Word was one of the first series centred on lesbians. A sequel, The L Word: Generation Q, came out in 2019.",
+      "explication_fr_FR": "The L Word a été l'une des premières séries centrées sur des lesbiennes. Une suite, The L Word: Generation Q, est sortie en 2019",
+      "explication_en_EN": "The L Word was one of the first series centred on lesbians. A sequel, The L Word: Generation Q, came out in 2019",
       "level": 2,
       "type": "quizz"
     },
@@ -2226,8 +2213,8 @@
       "reponse_en_EN": "2021",
       "other_reponses_fr_FR": "2013; 2004",
       "other_reponses_en_EN": "2013; 2004",
-      "explication_fr_FR": "La loi de bioéthique d'août 2021 a ouvert la procréation médicalement assistée aux couples de femmes et aux femmes seules. Avant, beaucoup devaient partir en Belgique ou en Espagne.",
-      "explication_en_EN": "The bioethics law of August 2021 opened assisted reproduction to female couples and single women. Before that, many had to go to Belgium or Spain.",
+      "explication_fr_FR": "La loi de bioéthique d'août 2021 a ouvert la procréation médicalement assistée aux couples de femmes et aux femmes seules. Avant, beaucoup devaient partir en Belgique ou en Espagne",
+      "explication_en_EN": "The bioethics law of August 2021 opened assisted reproduction to female couples and single women. Before that, many had to go to Belgium or Spain",
       "level": 2,
       "type": "quizz"
     },
@@ -2241,8 +2228,8 @@
       "reponse_en_EN": "Megan Rapinoe",
       "other_reponses_fr_FR": "Alex Morgan; Mia Hamm",
       "other_reponses_en_EN": "Alex Morgan; Mia Hamm",
-      "explication_fr_FR": "Megan Rapinoe a gagné les Coupes du monde 2015 et 2019. Elle s'est engagée pour les droits LGBT+ et pour l'égalité de salaire entre footballeuses et footballeurs.",
-      "explication_en_EN": "Megan Rapinoe won the 2015 and 2019 World Cups. She has campaigned for LGBT+ rights and for equal pay between women and men footballers.",
+      "explication_fr_FR": "Megan Rapinoe a gagné les Coupes du monde 2015 et 2019. Elle s'est engagée pour les droits LGBT+ et pour l'égalité de salaire entre footballeuses et footballeurs",
+      "explication_en_EN": "Megan Rapinoe won the 2015 and 2019 World Cups. She has campaigned for LGBT+ rights and for equal pay between women and men footballers",
       "level": 2,
       "type": "quizz"
     },
@@ -2256,8 +2243,8 @@
       "reponse_en_EN": "Shades of orange, white and shades of pink",
       "other_reponses_fr_FR": "Bleu, rose et blanc; Rose, violet et bleu",
       "other_reponses_en_EN": "Blue, pink and white; Pink, purple and blue",
-      "explication_fr_FR": "Ce drapeau a été créé en 2018 par Emily Gwen. Bleu, rose et blanc, c'est le drapeau trans ; rose, violet et bleu, le drapeau bi.",
-      "explication_en_EN": "This flag was created in 2018 by Emily Gwen. Blue, pink and white is the trans flag; pink, purple and blue is the bi flag.",
+      "explication_fr_FR": "Ce drapeau a été créé en 2018 par Emily Gwen. Bleu, rose et blanc, c'est le drapeau trans ; rose, violet et bleu, le drapeau bi",
+      "explication_en_EN": "This flag was created in 2018 by Emily Gwen. Blue, pink and white is the trans flag; pink, purple and blue is the bi flag",
       "level": 2,
       "type": "quizz"
     },
@@ -2271,8 +2258,8 @@
       "reponse_en_EN": "April 26",
       "other_reponses_fr_FR": "Le 17 mai; Le 31 mars",
       "other_reponses_en_EN": "May 17; March 31",
-      "explication_fr_FR": "Le 17 mai est la journée contre l'homophobie et la transphobie, et le 31 mars celle de la visibilité trans.",
-      "explication_en_EN": "May 17 is the day against homophobia and transphobia, and March 31 is Trans Day of Visibility.",
+      "explication_fr_FR": "Le 17 mai est la journée contre l'homophobie et la transphobie, et le 31 mars celle de la visibilité trans",
+      "explication_en_EN": "May 17 is the day against homophobia and transphobia, and March 31 is Trans Day of Visibility",
       "level": 3,
       "type": "quizz"
     },
@@ -2286,8 +2273,8 @@
       "reponse_en_EN": "Ellen DeGeneres",
       "other_reponses_fr_FR": "Oprah Winfrey; Whoopi Goldberg",
       "other_reponses_en_EN": "Oprah Winfrey; Whoopi Goldberg",
-      "explication_fr_FR": "La même année, son personnage de série faisait aussi son coming out. C'était une première à la télévision américaine, et sa série a été arrêtée l'année suivante.",
-      "explication_en_EN": "The same year, her sitcom character also came out. It was a first on American television, and her show was cancelled the following year.",
+      "explication_fr_FR": "La même année, son personnage de série faisait aussi son coming out. C'était une première à la télévision américaine, et sa série a été arrêtée l'année suivante",
+      "explication_en_EN": "The same year, her sitcom character also came out. It was a first on American television, and her show was cancelled the following year",
       "level": 3,
       "type": "quizz"
     },
@@ -2301,8 +2288,8 @@
       "reponse_en_EN": "Portrait of a Lady on Fire",
       "other_reponses_fr_FR": "La Vie d'Adèle; Carol",
       "other_reponses_en_EN": "Blue Is the Warmest Colour; Carol",
-      "explication_fr_FR": "Le film se passe en Bretagne au XVIIIe siècle. Il a reçu le prix du scénario au Festival de Cannes 2019.",
-      "explication_en_EN": "The film is set in 18th-century Brittany. It won the Best Screenplay award at the 2019 Cannes Film Festival.",
+      "explication_fr_FR": "Le film se passe en Bretagne au XVIIIe siècle. Il a reçu le prix du scénario au Festival de Cannes 2019",
+      "explication_en_EN": "The film is set in 18th-century Brittany. It won the Best Screenplay award at the 2019 Cannes Film Festival",
       "level": 3,
       "type": "quizz"
     },
@@ -2316,8 +2303,8 @@
       "reponse_en_EN": "Martina Navratilova",
       "other_reponses_fr_FR": "Serena Williams; Steffi Graf",
       "other_reponses_en_EN": "Serena Williams; Steffi Graf",
-      "explication_fr_FR": "C'est un record. À l'époque, son coming out lui a fait perdre de nombreux sponsors, mais elle est devenue une militante très écoutée.",
-      "explication_en_EN": "It's a record. At the time, coming out cost her many sponsors, but she became a highly respected activist.",
+      "explication_fr_FR": "C'est un record. À l'époque, son coming out lui a fait perdre de nombreux sponsors, mais elle est devenue une militante très écoutée",
+      "explication_en_EN": "It's a record. At the time, coming out cost her many sponsors, but she became a highly respected activist",
       "level": 3,
       "type": "quizz"
     },
@@ -2331,8 +2318,8 @@
       "reponse_en_EN": "The violet",
       "other_reponses_fr_FR": "La rose; Le lys",
       "other_reponses_en_EN": "The rose; The lily",
-      "explication_fr_FR": "Sappho évoque des couronnes de violettes dans ses poèmes. Au XXe siècle, offrir des violettes à une femme est devenu une façon discrète de déclarer son amour.",
-      "explication_en_EN": "Sappho mentions garlands of violets in her poems. In the 20th century, giving violets to a woman became a discreet way to declare one's love.",
+      "explication_fr_FR": "Sappho évoque des couronnes de violettes dans ses poèmes. Au XXe siècle, offrir des violettes à une femme est devenu une façon discrète de déclarer son amour",
+      "explication_en_EN": "Sappho mentions garlands of violets in her poems. In the 20th century, giving violets to a woman became a discreet way to declare one's love",
       "level": 3,
       "type": "quizz"
     },
@@ -2346,8 +2333,8 @@
       "reponse_en_EN": "Anne Lister",
       "other_reponses_fr_FR": "Jane Austen; Mary Shelley",
       "other_reponses_en_EN": "Jane Austen; Mary Shelley",
-      "explication_fr_FR": "Son journal fait plusieurs millions de mots. Elle est parfois appelée « la première lesbienne moderne », et la série Gentleman Jack (2019) raconte sa vie.",
-      "explication_en_EN": "Her diary runs to several million words. She is sometimes called \"the first modern lesbian\", and the series Gentleman Jack (2019) tells her story.",
+      "explication_fr_FR": "Son journal fait plusieurs millions de mots. Elle est parfois appelée « la première lesbienne moderne », et la série Gentleman Jack (2019) raconte sa vie",
+      "explication_en_EN": "Her diary runs to several million words. She is sometimes called \"the first modern lesbian\", and the series Gentleman Jack (2019) tells her story",
       "level": 4,
       "type": "quizz"
     },
@@ -2361,8 +2348,8 @@
       "reponse_en_EN": "The Daughters of Bilitis",
       "other_reponses_fr_FR": "Le Gay Liberation Front; Act Up",
       "other_reponses_en_EN": "The Gay Liberation Front; Act Up",
-      "explication_fr_FR": "Elle a été fondée notamment par le couple Del Martin et Phyllis Lyon. En 2008, elles ont été parmi les premières à se marier en Californie.",
-      "explication_en_EN": "It was co-founded by the couple Del Martin and Phyllis Lyon. In 2008, they were among the first to marry in California.",
+      "explication_fr_FR": "Elle a été fondée notamment par le couple Del Martin et Phyllis Lyon. En 2008, elles ont été parmi les premières à se marier en Californie",
+      "explication_en_EN": "It was co-founded by the couple Del Martin and Phyllis Lyon. In 2008, they were among the first to marry in California",
       "level": 4,
       "type": "quizz"
     },
@@ -2376,8 +2363,8 @@
       "reponse_en_EN": "The Well of Loneliness",
       "other_reponses_fr_FR": "Orlando; Mrs Dalloway",
       "other_reponses_en_EN": "Orlando; Mrs Dalloway",
-      "explication_fr_FR": "Le livre ne contient aucune scène explicite : il a été condamné seulement parce qu'il présentait l'amour entre femmes avec sympathie.",
-      "explication_en_EN": "The book contains no explicit scenes: it was condemned only because it portrayed love between women sympathetically.",
+      "explication_fr_FR": "Le livre ne contient aucune scène explicite : il a été condamné seulement parce qu'il présentait l'amour entre femmes avec sympathie",
+      "explication_en_EN": "The book contains no explicit scenes: it was condemned only because it portrayed love between women sympathetically",
       "level": 4,
       "type": "quizz"
     },
@@ -2391,8 +2378,8 @@
       "reponse_en_EN": "Monique Wittig",
       "other_reponses_fr_FR": "Simone de Beauvoir; Marguerite Duras",
       "other_reponses_en_EN": "Simone de Beauvoir; Marguerite Duras",
-      "explication_fr_FR": "Pour Monique Wittig, « femme » se définit par rapport aux hommes dans une société hétérosexuelle. Les lesbiennes, en échappant à ce rapport, sortent de cette catégorie.",
-      "explication_en_EN": "For Monique Wittig, \"woman\" is defined in relation to men in a heterosexual society. By escaping that relationship, lesbians step outside the category.",
+      "explication_fr_FR": "Pour Monique Wittig, « femme » se définit par rapport aux hommes dans une société hétérosexuelle. Les lesbiennes, en échappant à ce rapport, sortent de cette catégorie",
+      "explication_en_EN": "For Monique Wittig, \"woman\" is defined in relation to men in a heterosexual society. By escaping that relationship, lesbians step outside the category",
       "level": 4,
       "type": "quizz"
     },
@@ -2407,8 +2394,8 @@
       "reponse_en_EN": "Freddie Mercury",
       "other_reponses_fr_FR": "Elton John; George Michael",
       "other_reponses_en_EN": "Elton John; George Michael",
-      "explication_fr_FR": "Freddie Mercury n'a annoncé sa maladie que la veille de sa mort. Les bénéfices de « Bohemian Rhapsody », ressortie ensuite, ont été reversés à la lutte contre le sida.",
-      "explication_en_EN": "Freddie Mercury announced his illness only the day before he died. Proceeds from the re-release of \"Bohemian Rhapsody\" went to the fight against AIDS.",
+      "explication_fr_FR": "Freddie Mercury n'a annoncé sa maladie que la veille de sa mort. Les bénéfices de « Bohemian Rhapsody », ressortie ensuite, ont été reversés à la lutte contre le sida",
+      "explication_en_EN": "Freddie Mercury announced his illness only the day before he died. Proceeds from the re-release of \"Bohemian Rhapsody\" went to the fight against AIDS",
       "level": 1,
       "type": "quizz"
     },
@@ -2422,8 +2409,8 @@
       "reponse_en_EN": "Elton John",
       "other_reponses_fr_FR": "David Bowie; Sting",
       "other_reponses_en_EN": "David Bowie; Sting",
-      "explication_fr_FR": "Elton John a épousé David Furnish dès que le mariage entre hommes est devenu possible en Angleterre. Sa fondation lutte contre le sida depuis 1992.",
-      "explication_en_EN": "Elton John married David Furnish as soon as same-sex marriage became possible in England. His foundation has fought AIDS since 1992.",
+      "explication_fr_FR": "Elton John a épousé David Furnish dès que le mariage entre hommes est devenu possible en Angleterre. Sa fondation lutte contre le sida depuis 1992",
+      "explication_en_EN": "Elton John married David Furnish as soon as same-sex marriage became possible in England. His foundation has fought AIDS since 1992",
       "level": 1,
       "type": "quizz"
     },
@@ -2437,8 +2424,8 @@
       "reponse_en_EN": "Homophobia",
       "other_reponses_fr_FR": "L'hétérophobie; La xénophobie",
       "other_reponses_en_EN": "Heterophobia; Xenophobia",
-      "explication_fr_FR": "L'homophobie peut prendre la forme d'insultes, de violences ou de discriminations. En France, c'est une circonstance aggravante pour un délit.",
-      "explication_en_EN": "Homophobia can take the form of insults, violence or discrimination. In France, it is an aggravating circumstance for an offence.",
+      "explication_fr_FR": "L'homophobie peut prendre la forme d'insultes, de violences ou de discriminations. En France, c'est une circonstance aggravante pour un délit",
+      "explication_en_EN": "Homophobia can take the form of insults, violence or discrimination. In France, it is an aggravating circumstance for an offence",
       "level": 1,
       "type": "quizz"
     },
@@ -2452,8 +2439,8 @@
       "reponse_en_EN": "2013",
       "other_reponses_fr_FR": "1999; 2021",
       "other_reponses_en_EN": "1999; 2021",
-      "explication_fr_FR": "La loi a été adoptée en mai 2013. En 1999, c'est le PACS qui avait été créé, ouvert à tous les couples.",
-      "explication_en_EN": "The law was passed in May 2013. In 1999, France created the PACS, a civil union open to all couples.",
+      "explication_fr_FR": "La loi a été adoptée en mai 2013. En 1999, c'est le PACS qui avait été créé, ouvert à tous les couples",
+      "explication_en_EN": "The law was passed in May 2013. In 1999, France created the PACS, a civil union open to all couples",
       "level": 1,
       "type": "quizz"
     },
@@ -2467,8 +2454,8 @@
       "reponse_en_EN": "Tom Daley",
       "other_reponses_fr_FR": "Michael Phelps; Ian Thorpe",
       "other_reponses_en_EN": "Michael Phelps; Ian Thorpe",
-      "explication_fr_FR": "Après sa médaille d'or, Tom Daley a déclaré être « fier d'être un homme gay et un champion olympique ».",
-      "explication_en_EN": "After winning gold, Tom Daley said he was \"proud to be a gay man and an Olympic champion\".",
+      "explication_fr_FR": "Après sa médaille d'or, Tom Daley a déclaré être « fier d'être un homme gay et un champion olympique »",
+      "explication_en_EN": "After winning gold, Tom Daley said he was \"proud to be a gay man and an Olympic champion\"",
       "level": 2,
       "type": "quizz"
     },
@@ -2482,8 +2469,8 @@
       "reponse_en_EN": "Brokeback Mountain",
       "other_reponses_fr_FR": "Call Me by Your Name; Moonlight",
       "other_reponses_en_EN": "Call Me by Your Name; Moonlight",
-      "explication_fr_FR": "Le film a remporté le Lion d'or à Venise et trois Oscars. Il a beaucoup fait parler de l'homosexualité dans l'Amérique rurale.",
-      "explication_en_EN": "The film won the Golden Lion in Venice and three Oscars. It sparked wide discussion of homosexuality in rural America.",
+      "explication_fr_FR": "Le film a remporté le Lion d'or à Venise et trois Oscars. Il a beaucoup fait parler de l'homosexualité dans l'Amérique rurale",
+      "explication_en_EN": "The film won the Golden Lion in Venice and three Oscars. It sparked wide discussion of homosexuality in rural America",
       "level": 2,
       "type": "quizz"
     },
@@ -2495,8 +2482,8 @@
       "question_en_EN": "Which group sang \"YMCA\", which became a gay anthem?",
       "reponse_fr_FR": "Village People",
       "reponse_en_EN": "Village People",
-      "other_reponses_fr_FR": "Bee Gees; Boney M.",
-      "other_reponses_en_EN": "Bee Gees; Boney M.",
+      "other_reponses_fr_FR": "Bee Gees; Boney M",
+      "other_reponses_en_EN": "Bee Gees; Boney M",
       "explication_fr_FR": "Le groupe a été créé en 1977 avec des costumes inspirés des clichés de la culture gay : policier, cow-boy, motard…",
       "explication_en_EN": "The group was formed in 1977, with costumes inspired by gay culture clichés: cop, cowboy, biker…",
       "level": 2,
@@ -2512,8 +2499,8 @@
       "reponse_en_EN": "Act Up",
       "other_reponses_fr_FR": "SOS Homophobie; Amnesty International",
       "other_reponses_en_EN": "SOS Homophobie; Amnesty International",
-      "explication_fr_FR": "Act Up dénonçait l'inaction des gouvernements et des laboratoires face à l'épidémie. Sa branche française, Act Up-Paris, a été créée en 1989.",
-      "explication_en_EN": "Act Up denounced the inaction of governments and drug companies during the epidemic. Its French branch, Act Up-Paris, was founded in 1989.",
+      "explication_fr_FR": "Act Up dénonçait l'inaction des gouvernements et des laboratoires face à l'épidémie. Sa branche française, Act Up-Paris, a été créée en 1989",
+      "explication_en_EN": "Act Up denounced the inaction of governments and drug companies during the epidemic. Its French branch, Act Up-Paris, was founded in 1989",
       "level": 3,
       "type": "quizz"
     },
@@ -2527,8 +2514,8 @@
       "reponse_en_EN": "Robert Badinter",
       "other_reponses_fr_FR": "Simone Veil; Jack Lang",
       "other_reponses_en_EN": "Simone Veil; Jack Lang",
-      "explication_fr_FR": "Jusqu'en 1982, l'âge de consentement était plus élevé pour les relations homosexuelles. Robert Badinter est aussi celui qui a fait abolir la peine de mort en 1981.",
-      "explication_en_EN": "Until 1982, the age of consent was higher for same-sex relationships. Robert Badinter is also the minister who abolished the death penalty in 1981.",
+      "explication_fr_FR": "Jusqu'en 1982, l'âge de consentement était plus élevé pour les relations homosexuelles. Robert Badinter est aussi celui qui a fait abolir la peine de mort en 1981",
+      "explication_en_EN": "Until 1982, the age of consent was higher for same-sex relationships. Robert Badinter is also the minister who abolished the death penalty in 1981",
       "level": 3,
       "type": "quizz"
     },
@@ -2542,8 +2529,8 @@
       "reponse_en_EN": "Yes, the same rules apply to everyone",
       "other_reponses_fr_FR": "Non, ils sont toujours exclus; Seulement après un an sans relation",
       "other_reponses_en_EN": "No, they are still excluded; Only after a year without sex",
-      "explication_fr_FR": "Depuis mars 2022, le questionnaire ne demande plus l'orientation sexuelle : ce sont les comportements à risque qui comptent, pour tout le monde. Avant, ces hommes ont longtemps été exclus, puis soumis à des délais d'abstinence.",
-      "explication_en_EN": "Since March 2022, the questionnaire no longer asks about sexual orientation: risky behaviour is what counts, for everyone. Before that, these men were long excluded, then subject to abstinence periods.",
+      "explication_fr_FR": "Depuis mars 2022, le questionnaire ne demande plus l'orientation sexuelle : ce sont les comportements à risque qui comptent, pour tout le monde. Avant, ces hommes ont longtemps été exclus, puis soumis à des délais d'abstinence",
+      "explication_en_EN": "Since March 2022, the questionnaire no longer asks about sexual orientation: risky behaviour is what counts, for everyone. Before that, these men were long excluded, then subject to abstinence periods",
       "level": 3,
       "type": "quizz"
     }
