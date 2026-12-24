@@ -3,14 +3,89 @@
     "id": "news_1",
     "published": false,
     "lang": "fr-Fr",
-    "date": "2026-12-04",
-    "image": "https://cdn.pixabay.com/photo/2026/12/02/13/52/13-52-33-88_1280.jpg",
-    "title": "Infos test",
-    "text": "Lorem Ipsum.",
+    "date": "2026-12-11",
+    "image": "",
+    "title": "Il garde son pin's arc-en-ciel et décroche le bronze",
+    "text": "Sommé de retirer son pin's Pride à la finale du Grand Prix de patinage, en Chine, le Français Kevin Aymoz a tenu bon et fini sur le podium. Depuis, la fédération chinoise de patinage lui a présenté ses excuses.",
     "links": [
       {
-        "label": "Lire l'article",
-        "url": "https://www.lgbtqnation.com/"
+        "label": "Lire l'article (en anglais)",
+        "url": "https://www.thepinknews.com/2026/12/22/kevin-aymoz-pride-pin-china-2026/"
+      }
+    ]
+  },
+  {
+    "id": "news_2",
+    "published": false,
+    "lang": "fr-Fr",
+    "date": "2026-12-17",
+    "image": "",
+    "title": "Deux pères gagnent contre la République tchèque",
+    "text": "Prague refusait de reconnaître comme parents deux hommes ayant adopté leur fils au Royaume-Uni. La Cour européenne des droits de l'homme y voit une atteinte à leur vie familiale.",
+    "links": [
+      {
+        "label": "Lire l'article (en anglais)",
+        "url": "https://www.lgbtqnation.com/2026/12/european-court-rules-against-czech-anti-gay-adoption-policy-a-significant-legal-victory/"
+      }
+    ]
+  },
+  {
+    "id": "news_3",
+    "published": false,
+    "lang": "fr-Fr",
+    "date": "2026-12-01",
+    "image": "",
+    "title": "Japon : le mariage de deux femmes reconnu, une première",
+    "text": "Rei et Coralie s'étaient dit oui en France en 2018. Un tribunal japonais ordonne à la ville d'Amagasaki d'enregistrer leur union. Le pays n'autorise toujours pas le mariage entre personnes de même sexe.",
+    "links": [
+      {
+        "label": "Lire l'article (en anglais)",
+        "url": "https://www.lgbtqnation.com/2026/12/groundbreaking-japanese-court-recognizes-same-couples-marriage-for-the-first-time/"
+      }
+    ]
+  },
+  {
+    "id": "news_4",
+    "published": false,
+    "lang": "en-US",
+    "date": "2026-12-11",
+    "image": "",
+    "title": "He kept his rainbow pin on and took bronze",
+    "text": "Ordered to remove his Pride pin at figure skating's Grand Prix Final in China, France's Kevin Aymoz stood firm and finished on the podium. The Chinese skating association has since apologized to him.",
+    "links": [
+      {
+        "label": "Read the article",
+        "url": "https://www.thepinknews.com/2026/12/22/kevin-aymoz-pride-pin-china-2026/"
+      }
+    ]
+  },
+  {
+    "id": "news_5",
+    "published": false,
+    "lang": "en-US",
+    "date": "2026-12-17",
+    "image": "",
+    "title": "Two dads win their case against the Czech Republic",
+    "text": "Prague would not recognize two men as the parents of the son they adopted in the UK. The European Court of Human Rights says this breached their right to family life.",
+    "links": [
+      {
+        "label": "Read the article",
+        "url": "https://www.lgbtqnation.com/2026/12/european-court-rules-against-czech-anti-gay-adoption-policy-a-significant-legal-victory/"
+      }
+    ]
+  },
+  {
+    "id": "news_6",
+    "published": false,
+    "lang": "en-US",
+    "date": "2026-12-01",
+    "image": "",
+    "title": "Japan: two women's marriage recognized in a first",
+    "text": "Rei and Coralie tied the knot in France in 2018. A Japanese court has now told the city of Amagasaki to register their union. Same-sex marriage is still not legal in Japan.",
+    "links": [
+      {
+        "label": "Read the article",
+        "url": "https://www.lgbtqnation.com/2026/12/groundbreaking-japanese-court-recognizes-same-couples-marriage-for-the-first-time/"
       }
     ]
   }
